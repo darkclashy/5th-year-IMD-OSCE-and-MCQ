@@ -637,6 +637,164 @@ body[data-cosmetic-cursor="pixel-pointer"],.reward-preview[data-preview="pixel-p
 .imd-import-dialog form .button{justify-self:start}
 .imd-import-dialog .imd-import-success{color:var(--ink);font-weight:650;margin:0}
 
+body[data-study-block="obgyn"]{--ink:#302843;--muted:#635674;--dark:#563873;--green:#6a477f;--line:#e5dced;--paper:#f9f5fb;--ob-canvas:#f7f3fa;--ob-panel:#fff;--ob-tint:#f0e7f7;--ob-strong:#e6d8f0;--ob-edge:#ded0e9;--ob-accent:#653f7c;background:var(--ob-canvas)}
+body[data-study-block="obgyn"] :is(.top,#sync-status:not(:empty)){background:var(--ob-panel)}
+.study-full[data-study-block="obgyn"] .study-content{overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable}
+.study-full[data-study-block="obgyn"] .study-content:focus-visible{outline:2px solid var(--ob-accent);outline-offset:-2px}
+:root[data-theme="dark"] body[data-study-block="obgyn"]{--theme-canvas:#1b1622;--theme-header:#241c2c;--theme-panel:#2a2134;--theme-tint:#372943;--theme-strong:#493458;--theme-edge:#5d486d;--theme-accent:#e1baf7;--theme-action:#573668;--ob-canvas:var(--theme-canvas);--ob-panel:var(--theme-panel);--ob-tint:var(--theme-tint);--ob-strong:var(--theme-strong);--ob-edge:var(--theme-edge);--ob-accent:var(--theme-accent)}
+.ob-wrap{max-width:1240px;margin:auto;padding:24px clamp(14px,3vw,44px) 60px;display:grid;gap:18px;min-width:0}
+.ob-head,.ob-box{padding:clamp(16px,3vw,29px);border:1px solid var(--ob-edge);border-radius:17px;min-width:0}
+.ob-head{background:var(--ob-tint);display:grid;justify-items:start;gap:.7rem}
+.ob-head h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.07;margin:0;letter-spacing:-.045em;overflow-wrap:anywhere}
+.ob-head :is(p,.eyebrow){margin:0}.ob-head p{max-width:68ch}.ob-wrap .eyebrow,.ob-source,.ob-back{color:var(--ob-accent);font-weight:700}
+.ob-wrap :is(.ob-source,.ob-back){text-underline-offset:.2em;text-decoration:underline}
+.ob-box{background:var(--ob-panel);display:grid;gap:.85rem}
+.ob-box :is(h2,p,ul,ol){margin:0}.ob-box h2{font-size:clamp(1.2rem,2.6vw,1.65rem);line-height:1.24}.ob-box li+li{margin-top:.45em}
+.ob-box-heading{display:flex;align-items:baseline;justify-content:space-between;column-gap:24px;row-gap:4px;flex-wrap:wrap}
+.ob-source{font-size:.85rem;justify-self:start;align-self:start;display:inline-block}
+.ob-notice{margin:0;padding:.75rem 1rem;border-left:3px solid var(--ob-accent);background:var(--ob-tint);font-size:.9rem;color:var(--ink)}
+.ob-caption{font-size:.86rem;color:var(--muted)}
+.ob-disclosure{border:1px solid var(--ob-edge);border-radius:10px;background:var(--ob-panel);min-width:0}
+.ob-disclosure[open]{background:var(--ob-tint)}
+.ob-disclosure summary{padding:.7rem .85rem;font-weight:650;cursor:pointer}
+.ob-disclosure>:not(summary){margin:.45rem .85rem .85rem}
+.ob-disclosure img{display:block;width:auto;max-width:calc(100% - 1.7rem);height:auto;object-fit:contain;border-radius:6px}
+.ob-disclosure label{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;font-size:.87rem;font-weight:650}
+.ob-table-scroll{overflow:auto;max-height:32rem;border:1px solid var(--ob-edge);border-radius:8px}
+.ob-table-scroll table{border-collapse:collapse;min-width:850px;font-size:.81rem;width:100%;background:var(--ob-panel)}
+.ob-table-scroll :is(th,td){border:1px solid var(--ob-edge);padding:.55rem .7rem;text-align:left;vertical-align:top}
+.ob-table-scroll thead th{position:sticky;top:0;background:var(--ob-strong);z-index:1}
+.ob-table-scroll tbody th{background:var(--ob-tint);white-space:nowrap}
+.ob-table-scroll small,.ob-table-scroll td span{display:block}
+.ob-table-scroll small{font-size:.72rem;font-weight:750;color:var(--muted);margin-bottom:.2rem}
+.ob-table-scroll .ob-table-P{background:#fff4d6}.ob-table-scroll .ob-table-T{background:#f9e8ed}
+.ob-table-scroll .ob-table-H{background:#e4f1ef}.ob-table-scroll .ob-table-C{background:#e9effb}.ob-table-scroll .ob-table-O{background:#f1e8f8}
+.ob-table-missing{font-style:italic;color:var(--muted)}
+:root[data-theme="dark"] .ob-table-scroll .ob-table-P{background:#403626}
+:root[data-theme="dark"] .ob-table-scroll .ob-table-T{background:#412a37}
+:root[data-theme="dark"] .ob-table-scroll .ob-table-H{background:#233b3b}
+:root[data-theme="dark"] .ob-table-scroll .ob-table-C{background:#28354f}
+:root[data-theme="dark"] .ob-table-scroll .ob-table-O{background:#3a2b49}
+.ob-station-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;min-width:0}
+.ob-station-card{display:flex;flex-direction:column;gap:.45rem;padding:1rem;border:1px solid var(--ob-edge);border-radius:12px;background:var(--ob-panel);color:var(--ink);text-decoration:none;min-width:0}
+.ob-station-card :is(strong,small){overflow-wrap:anywhere}.ob-station-card:hover,.ob-station-card:focus-visible{background:var(--ob-tint);border-color:var(--ob-accent)}
+.ob-station-card small,.ob-repeats small{color:var(--muted)}.ob-station-card strong{font-size:1.05rem}
+.ob-search,.ob-clock{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.ob-visual-shortcuts,.ob-figure-links{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1rem}
+.ob-saq-figure{margin:0;padding:clamp(.4rem,2vw,1rem);border:1px solid var(--ob-edge);border-radius:11px;background:var(--ob-panel);display:grid;gap:.5rem;justify-items:center}
+.ob-saq-figure img,.ob-disclosure .ob-saq-figure img{display:block;width:auto;height:auto;max-width:100%;object-fit:contain}
+.ob-saq-figure figcaption{font-size:.85rem;color:var(--muted);text-align:center}
+.ob-saq-figure .ob-figure-links{justify-content:center}
+.ob-clock output{font-size:1.2rem;min-width:4ch;font-variant-numeric:tabular-nums;font-weight:750}
+.ob-search :is(input,select),.ob-disclosure select{min-width:0;max-width:100%;font:inherit;padding:.55rem .7rem;border:1px solid var(--ob-edge);border-radius:8px;background:var(--ob-panel);color:var(--ink)}
+.ob-search input{flex:0 1 320px}
+.ob-checklist{display:grid;gap:.65rem}
+.ob-checklist fieldset{display:grid;gap:.35rem;margin:0;border:1px solid var(--ob-edge);border-radius:8px}
+.ob-checklist legend{font-weight:700}
+.ob-checkline{display:flex;gap:.6rem;align-items:flex-start}.ob-checkline input{margin-top:.3em;flex:none}.ob-checkline:has(input:checked) span{color:var(--muted);text-decoration:line-through}
+.ob-repeats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:.65rem;padding:0;list-style:none}
+.ob-repeats li,.ob-repeats li+li{margin:0;display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;padding:.7rem .8rem;border-radius:8px;background:var(--ob-tint);min-width:0}
+.ob-repeats li a{color:var(--ob-accent);font-weight:750}.ob-repeats li small{display:block;margin-top:.25rem}
+.ob-count{border-radius:999px;padding:.18rem .5rem;background:var(--ob-strong);font-weight:750;white-space:nowrap}
+@media(max-width:480px){.ob-wrap{padding-inline:10px}.ob-search{align-items:stretch}.ob-search :is(input,select){flex:1 1 100%}.ob-box-heading .ob-source{margin-bottom:.1rem}}
+
+/* Model and read-aloud rubric stay beside each other on wide screens. */
+.pelvic-station{min-width:0;display:grid;gap:14px;padding-bottom:28px}
+.pelvic-topline{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.pelvic-station .ob-notice{margin:0}
+.pelvic-steps{display:flex;gap:6px;flex-wrap:wrap}
+.pelvic-step{color:var(--ink);border:1px solid var(--line);border-radius:9px;font:650 .76rem/1.3 system-ui;background:var(--paper);padding:7px 9px;cursor:pointer;text-align:left}
+.pelvic-step[aria-current="step"]{background:#633d72;border-color:#633d72;color:white}
+.pelvic-layout{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:16px;align-items:start}
+.pelvic-visual,.pelvic-copy{min-width:0;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.pelvic-copy{padding:clamp(13px,2vw,22px);display:grid;gap:14px;align-content:start}
+.pelvic-model-bar{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-bottom:9px}
+.pelvic-views,.pelvic-tools,.pelvic-nav,.pelvic-sides{display:flex;gap:5px;flex-wrap:wrap}
+.pelvic-model-bar .button,.pelvic-sides .button{padding:5px 7px;font-size:11.5px;border-radius:7px}
+.pelvic-model-bar [aria-pressed="true"],.pelvic-sides [aria-pressed="true"]{border-color:#9e73ad;color:var(--ink);background:color-mix(in srgb,#985dad 17%,var(--paper))}
+.pelvic-stage{position:relative;overflow:hidden;isolation:isolate;min-height:300px;height:clamp(340px,48vh,540px);border-radius:12px;color:#fff0f7;background:radial-gradient(ellipse at 43% 42%,#4c3a5d,#2a2037 65%,#221a2e)}
+.pelvic-stage:focus-visible{outline:3px solid #a474b4;outline-offset:3px}
+.pelvic-stage canvas,.pelvic-stage img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pelvic-stage canvas{touch-action:none;cursor:grab}
+.pelvic-stage canvas:active{cursor:grabbing}
+.pelvic-stage img{object-fit:contain;margin:0}
+.pelvic-stage-badge{position:absolute;top:9px;left:9px;color:#f5d6ee;border:1px solid #937391;background:#2a2037c9;font:800 9px/1.3 system-ui;letter-spacing:.06em;padding:4px 6px;border-radius:5px;pointer-events:none}
+.pelvic-status{position:absolute;inset:auto 12px 12px;z-index:2;background:#251931ea;color:#fff0f7;padding:9px 11px;border-radius:8px;margin:0;font-size:.82rem}
+.pelvic-hotspots{position:absolute;inset:0;pointer-events:none}
+.pelvic-marker{position:absolute;transform:translate(4px,-50%);padding:3px 6px 3px 13px;border:1px solid #ad85a8;border-radius:6px;background:#271a34e8;color:white;font:700 clamp(9px,1.2vw,11px)/1.25 system-ui;white-space:nowrap;text-shadow:0 1px 4px #000}
+.pelvic-marker::before{content:"";position:absolute;left:4px;top:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:var(--mark);box-shadow:0 0 8px var(--mark)}
+.pelvic-marker:nth-child(2n){transform:translate(calc(-100% - 4px),-50%);padding:3px 13px 3px 6px}
+.pelvic-marker:nth-child(2n)::before{left:auto;right:4px}
+.pelvic-hint{display:block;margin:7px 0 2px;color:var(--muted);font-size:.71rem}
+.pelvic-model-cue{margin:7px 0;color:var(--ink);font-size:.81rem}
+.pelvic-sides[hidden]{display:none}
+.pelvic-anatomy{display:flex;flex-wrap:wrap;gap:5px;border-top:1px solid var(--line);margin-top:10px;padding-top:9px}
+.pelvic-anatomy-chip{display:inline-flex;align-items:center;gap:5px;font:650 .70rem/1.3 system-ui;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 7px;cursor:pointer}
+.pelvic-anatomy-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mark);border:1px solid #775c78}
+.pelvic-anatomy-chip[aria-pressed="true"]{border-color:#9362a0;outline:1px solid #9362a0}
+.pelvic-speech-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}
+.pelvic-speech-top .eyebrow{grid-column:1/-1}
+.pelvic-speech-top h2{margin:0;font-size:clamp(1.18rem,2.3vw,1.65rem);letter-spacing:-.033em;line-height:1.13}
+.pelvic-say{padding:11px 13px;border-left:3px solid #ae7daf;background:color-mix(in srgb,#a365a7 9%,var(--white));border-radius:0 9px 9px 0}
+.pelvic-copy h3{margin:0 0 6px;font-size:.9rem}
+.pelvic-say p,.pelvic-check ul{margin:0;color:var(--ink);font-size:.88rem}
+.pelvic-say p+p,.pelvic-check li+li{margin-top:7px}
+.pelvic-check ul{padding-left:1.15em}
+.pelvic-nav{justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+.pelvic-case{border-top:1px solid var(--line);padding:10px 0}
+.pelvic-case p,.pelvic-credits p{margin:3px 0 7px;font-size:.87rem;color:var(--muted)}
+@media(max-width:820px){.pelvic-layout{grid-template-columns:1fr}.pelvic-stage{height:clamp(285px,42vh,430px);min-height:260px}}
+@media(max-width:490px){.pelvic-step{padding:6px;font-size:.68rem}.pelvic-stage{height:300px}.pelvic-station{gap:11px}.pelvic-model-bar .button{padding:5px 6px}}
+@media(max-width:570px){.pelvic-steps{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px}.pelvic-step{flex:none;white-space:nowrap}}
+.ob-head.pelvic-hero{min-height:0;padding:18px clamp(14px,3vw,30px);margin-bottom:0}
+.pelvic-hero h1{font-size:clamp(2rem,4.5vw,3.25rem);margin:.18em 0}
+.pelvic-os-view{position:absolute;right:9px;bottom:9px;display:grid;justify-items:center;margin:0;padding:5px 8px 6px;border:1px solid #937391;border-radius:10px;background:#251931e8;color:#f5deec;pointer-events:none;text-align:center;font:700 10.5px/1.22 system-ui}
+.pelvic-os-view small{font-size:9px;font-weight:500;color:#e9c7dc}
+.pelvic-os-view[hidden]{display:none}
+
+/* Master OSCE Quiz: the station library and the single-question runner. */
+.ob-quiz-head{min-height:0!important;padding:clamp(14px,2.2vw,26px) clamp(16px,3vw,34px)!important}
+.ob-quiz-head h1{font-size:clamp(1.95rem,4.2vw,3.2rem)}
+.ob-quiz-nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 11px}
+.ob-quiz-nav .ob-count{margin-left:auto}
+.ob-quiz-mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-bottom:14px}
+.ob-quiz-mode{min-height:128px;align-content:center;font-size:1.05rem}
+.ob-quiz-topic{width:100%;text-align:left;color:var(--ink);font:inherit;cursor:pointer}
+.ob-quiz-filters{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ob-quiz-filters label{display:grid;gap:4px;color:var(--ink);font-size:.83rem;font-weight:700;flex:1;max-width:400px;min-width:min(170px,100%)}
+.ob-quiz-filters input,.ob-quiz-filters select,.ob-quiz-form textarea{display:block;width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}
+.ob-quiz-topic-group{margin:0 0 18px}
+.ob-quiz-topic-group h2{margin:0 0 8px;font-size:1.19rem}
+.ob-quiz-missed{border-color:#aa7c45!important}
+.ob-quiz-runner,.ob-quiz-summary{max-width:850px;margin-inline:auto;width:100%;display:grid;gap:13px}
+.ob-quiz-runner h1{font-size:clamp(1.25rem,2.7vw,1.85rem);letter-spacing:-.025em;margin:0;line-height:1.24}
+.ob-quiz-runner :focus-visible{outline-offset:3px}
+.ob-quiz-runner>button{justify-self:start}
+.ob-quiz-run-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted)}
+.ob-quiz-subject{font-size:.8rem;font-weight:680}
+.ob-quiz-options{display:grid;gap:8px}
+.ob-quiz-option{display:flex;gap:10px;align-items:center;text-align:left;padding:11px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}
+.ob-quiz-option:hover:not(:disabled){border-color:#9b6aa7}
+.ob-quiz-option b{display:grid;place-items:center;width:25px;height:25px;flex:none;border-radius:6px;background:color-mix(in srgb,#ae75be 16%,var(--paper));font-size:.8rem}
+.ob-quiz-option small{margin-left:auto;text-align:right;font-size:.72rem;flex:none}
+.ob-quiz-option:disabled{opacity:1;cursor:default}
+.ob-quiz-option.is-correct,.ob-quiz-feedback.is-correct{background:color-mix(in srgb,#398661 19%,var(--paper));border-color:#4e9475}
+.ob-quiz-option.is-incorrect,.ob-quiz-feedback.is-incorrect{background:color-mix(in srgb,#bf5865 17%,var(--paper));border-color:#bd6175}
+.ob-quiz-form{display:grid;gap:10px}
+.ob-quiz-answer-label{display:grid;gap:5px;font-weight:700}
+.ob-quiz-form textarea{resize:vertical;min-height:108px;line-height:1.5;font-weight:400}
+.ob-quiz-mic{display:flex;align-items:center;gap:8px 11px;flex-wrap:wrap}
+.ob-quiz-mic small{color:var(--muted);font-size:.78rem;flex:1;min-width:min(200px,100%)}
+.ob-quiz-mic button[aria-pressed="true"]{border-color:#bc6174!important}
+.ob-quiz-feedback{display:grid;gap:7px;border:1px solid var(--line);border-radius:10px;padding:13px}
+.ob-quiz-feedback h2,.ob-quiz-feedback p,.ob-quiz-feedback .ob-quiz-nav{margin:0}
+.ob-quiz-feedback .ob-source{justify-self:start}
+.ob-quiz-entered{white-space:pre-wrap;overflow-wrap:anywhere}
+.ob-quiz-missed-list{display:grid;gap:10px}
+.ob-quiz-retry h2{font-size:1.03rem;margin:5px 0 8px}
+.ob-quiz-retry .ob-quiz-nav{margin-bottom:0}
+@media(max-width:540px){.ob-quiz-mode-grid{grid-template-columns:1fr}.ob-quiz-mode{min-height:97px}.ob-quiz-option{gap:7px;padding:9px}.ob-quiz-option small{flex:none;max-width:6em;white-space:normal}}
+
 #pages-file-open[hidden],#imd-lecture-open[hidden],#imd-lecture-embedded[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg?v=blue-tiles-1"></head>
 <body data-library-access="checking">
 <section id="library-gate" class="library-gate" aria-labelledby="library-gate-title">
@@ -701,7 +859,7 @@ body[data-cosmetic-cursor="pixel-pointer"],.reward-preview[data-preview="pixel-p
  function setAuthenticated(value){signedIn=value===true;}
  const apiPath=p=>p.startsWith("/study-api/");
  function protectedPath(p){
-  return apiPath(p)||/^\/(?:amb-|pediatrics-|imd-)[a-z0-9][a-z0-9./_-]*$/i.test(p)&&!p.endsWith(".html");
+  return apiPath(p)||/^\/(?:amb-|pediatrics-|imd-|obgyn-)[a-z0-9][a-z0-9./_-]*$/i.test(p)&&!p.endsWith(".html");
  }
  function route(input){
   if(typeof input!=="string"||!input.startsWith("/")||input.startsWith("//"))return null;
@@ -891,6 +1049,12 @@ window.examCatalog=[{
  {id:"mcq",name:"MCQs",title:"Master MCQ Portal",detail:"Practice Pediatrics MCQs by topic.",mode:"ped-mcq"},
  {id:"saq",name:"SAQs",title:"Short-answer questions",detail:"Pediatrics SAQs will appear here once the source material is added."}
  ]
+ },{
+ id:"obgyn",name:"OBGYN",detail:"Obstetrics and gynecology · OSCE and short-answer practice",icon:"◇",sections:[
+ {id:"osce",name:"OSCE",title:"Master OSCE Portal",detail:"Past batch stations, focused history taking and oral stations.",mode:"obgyn-osce"},
+ {id:"mcq",name:"MCQs",title:"Master MCQ Portal",detail:"Reserved for the next MCQ build.",mode:"obgyn-mcq"},
+ {id:"saq",name:"SAQs",title:"Short-answer questions",detail:"Past SAQs grouped by topic and source-reported repeats.",mode:"obgyn-saq"}
+ ],resources:[{name:"OBGYN OSCE file",pages:111},{name:"Compiled OBGYN SAQs",pages:53}]
  }]
  },{
  id:"year-5",name:"Year 5",detail:"Clinical study and exam practice",icon:"05",children:[{
@@ -1214,7 +1378,7 @@ window.studyRewards=(()=>{
 </script>
 <script>"use strict";
 window.accounts=(()=>{
- const keys=new Set(["imd_osce_missed_q_v1","imd_5th_year_mcq_rebuilt_state_v2","imd_individual_batch_attempts_v1","amb_osce_attempts_v1","amb_mcq_progress_v1","amb_mcq_practice_v1","ped_mcq_progress_v1","ped_mcq_practice_v1"]);
+ const keys=new Set(["imd_osce_missed_q_v1","imd_5th_year_mcq_rebuilt_state_v2","imd_individual_batch_attempts_v1","amb_osce_attempts_v1","amb_mcq_progress_v1","amb_mcq_practice_v1","ped_mcq_progress_v1","ped_mcq_practice_v1","obgyn_osce_quiz_v1"]);
  const nav=document.querySelector("#account-nav"),dialog=document.querySelector("#account-dialog"),status=document.querySelector("#sync-status");
  let user=null,records={},pending=new Map(),conflicts=new Set(),busy=null,delay=null,loading,failed=false;
  const bus=typeof BroadcastChannel==="function"?new BroadcastChannel("exam-library-session"+(window.pagesTransport?.active?":pages":"")):null;
@@ -2624,6 +2788,1019 @@ window.studyTheme=(()=>{
 })(globalThis);
 </script>
 <script>"use strict";
+window.obgynPelvis=(()=>{
+ const anatomy={
+  uterus:{name:"Uterus",color:"#d879a2",at:[.08,.20,.55]},
+  cervix:{name:"Cervix",color:"#f7a8bd",at:[.118,-.174,-.094]},
+  vagina:{name:"Vaginal canal",color:"#de9aa8",at:[.12,-.80,.105]},
+  tubes:{name:"Uterine tubes",color:"#e8a695",at:[-.67,.57,.47]},
+  ovaries:{name:"Ovaries",color:"#f0cd91",at:[.98,.55,.47]},
+  bladder:{name:"Bladder · anterior",color:"#63b8c7",at:[.05,-.36,.83]},
+  bones:{name:"Bony pelvis",color:"#e5d4bd",at:[-1.63,.96,-.53]},
+  vulva:{name:"Vulva · schematic",color:"#efb2a9",at:[.09,-1.27,.14]}
+ };
+ const labels={front:"Anterior",side:"Side",canal:"Canal",external:"External"};
+ const E=(tag,text,cl)=>{const el=document.createElement(tag);if(text!=null)el.textContent=text;if(cl)el.className=cl;return el};
+ const B=(label,run,cl="button secondary")=>{const b=E("button",label,cl);b.type="button";b.addEventListener("click",run);return b};
+ const H=(url,label)=>{const a=E("a",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a};
+ const addList=xs=>{const ul=E("ul");xs.forEach(x=>ul.append(E("li",x)));return ul};
+ let asset,mathLoader;
+ function loadThree(){
+  if(window.THREE)return Promise.resolve();
+  if(!mathLoader){
+   mathLoader=(async()=>{
+    const path="/obgyn-three.js",remote=window.pagesTransport?.active?await window.pagesTransport.blob(path):path;
+    await new Promise((resolve,reject)=>{
+     const s=document.createElement("script");
+     s.src=remote;s.integrity="sha256-knS7zsjZYWhibHMrXTHHdaqM+36qBZm+wMF1kIosHOI=";
+     s.addEventListener("load",()=>{s.remove();if(window.THREE)resolve();else reject(Error("renderer"));},{once:true});
+     s.addEventListener("error",()=>{s.remove();reject(Error("renderer"));},{once:true});document.head.append(s);
+    });
+   })().catch(e=>{mathLoader=null;throw e;});
+  }
+  return mathLoader;
+ }
+ function meshData(){
+  if(!asset)asset=fetch("/obgyn-pelvic-mesh.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("asset");return r.json()}).catch(e=>{asset=null;throw e});
+  return asset;
+ }
+ function softwareRenderer(T){
+  const canvas=document.createElement("canvas"), g=canvas.getContext("2d",{alpha:true});
+  if(!g)throw Error("canvas");
+  let w=1,h=1;const v=new T.Vector3(),matrix=new T.Matrix4();
+  const styles=new Map();
+  function style(base,n){
+   const k=base+":"+n;if(styles.has(k))return styles.get(k);
+   const f=.50+.075*n,c=k=>Math.max(0,Math.min(255,Math.round(k*f)));
+   const col="rgb("+[c(base>>16),c((base>>8)&255),c(base&255)].join(",")+")";
+   styles.set(k,col);return col;
+  }
+  return {domElement:canvas,setPixelRatio(){},setClearColor(){},dispose(){styles.clear();},
+    setSize(width,height){
+     // Bound rendering cost on tablets and on devices with no working GPU.
+     const scale=Math.min(1,720/width,660/height);
+     w=Math.round(width*scale);h=Math.round(height*scale);canvas.width=w;canvas.height=h;
+    },
+    render(scene,camera){
+     g.clearRect(0,0,w,h);
+     const solid=[],ghost=[];
+     scene.traverseVisible(o=>{
+      if(!o.isMesh)return;
+      const pos=o.geometry.attributes.position, index=o.geometry.index,source=o.material;
+      if(!pos||!index||!index.count)return;
+      const alpha=source.opacity??1, dest=alpha<.96?ghost:solid, base=source.color.getHex();
+      matrix.multiplyMatrices(camera.matrixWorldInverse,o.matrixWorld);
+      const local=new Float32Array(pos.count*6);
+      for(let i=0;i<pos.count;i++){
+       const j=i*6;
+       v.fromBufferAttribute(pos,i).applyMatrix4(matrix);
+       local[j]=v.x;local[j+1]=v.y;local[j+2]=v.z;
+       v.applyMatrix4(camera.projectionMatrix);
+       local[j+3]=(v.x*.5+.5)*w;local[j+4]=(.5-v.y*.5)*h;
+      }
+      const ids=index.array,n=ids.length;
+      for(let i=0;i<n;i+=3){
+       const a=ids[i]*6,b=ids[i+1]*6,c=ids[i+2]*6;
+       if(local[a+2]>-.03||local[b+2]>-.03||local[c+2]>-.03)continue;
+       const ax=local[a+3],ay=local[a+4],bx=local[b+3],by=local[b+4],cx=local[c+3],cy=local[c+4];
+       if((ax<0&&bx<0&&cx<0)||(ay<0&&by<0&&cy<0)||(ax>w&&bx>w&&cx>w)||(ay>h&&by>h&&cy>h))continue;
+       const area=(bx-ax)*(cy-ay)-(by-ay)*(cx-ax);
+       if(Math.abs(area)<.092||area>0)continue;
+       const ux=local[b]-local[a],uy=local[b+1]-local[a+1],uz=local[b+2]-local[a+2];
+       const vx=local[c]-local[a],vy=local[c+1]-local[a+1],vz=local[c+2]-local[a+2];
+       const nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;
+       const lum=(nx*.28+ny*.35+nz*.89)/(Math.hypot(nx,ny,nz)||1);
+       const tone=Math.max(0,Math.min(8,Math.round(2+lum*5)));
+       dest.push([local[a+2]+local[b+2]+local[c+2],style(base,tone),alpha,ax,ay,bx,by,cx,cy]);
+      }
+     });
+     for(const group of [ghost,solid]){
+      group.sort((a,b)=>a[0]-b[0]);
+      for(const f of group){
+       g.globalAlpha=f[2];g.fillStyle=f[1];
+       g.beginPath();g.moveTo(f[3],f[4]);g.lineTo(f[5],f[6]);g.lineTo(f[7],f[8]);g.closePath();g.fill();
+       if(group===solid){g.strokeStyle=f[1];g.lineWidth=.5;g.stroke();}
+      }
+     }
+     g.globalAlpha=1;
+    }
+  };
+ }
+ function makeViewer(stage){
+  const T=window.THREE;let renderer,soft=false;
+  try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"low-power"});}
+  catch{soft=true;renderer=softwareRenderer(T);}
+  if(soft)stage.dataset.renderMode="software-3d";
+  else stage.dataset.renderMode="webgl";
+  renderer.setPixelRatio(Math.min(1.7,window.devicePixelRatio||1));
+  renderer.outputEncoding=T.sRGBEncoding;
+  renderer.setClearColor(0x221a32,0);
+  const canvas=renderer.domElement;canvas.setAttribute("aria-hidden","true");stage.prepend(canvas);
+  const scene=new T.Scene(), camera=new T.PerspectiveCamera(37,1,.025,40), V=(a)=>new T.Vector3(...a);
+  scene.add(new T.HemisphereLight(0xffeaf5,0x625378,1.33));
+  const key=new T.DirectionalLight(0xffe1cb,1.0);key.position.set(3,4,6);scene.add(key);
+  const rim=new T.DirectionalLight(0xbad5ff,.75);rim.position.set(-4,2,-4);scene.add(rim);
+  const groups={};
+  for(const name of Object.keys(anatomy)){groups[name]=new T.Group();scene.add(groups[name]);}
+  const mat=(color,metalness=.04,roughness=.52)=>new T.MeshStandardMaterial({color,metalness,roughness,side:T.DoubleSide});
+  const ball=(group,pos,size,material)=>{
+   const m=new T.Mesh(new T.SphereGeometry(1,soft?12:28,soft?8:18),material);m.scale.set(...size);m.position.set(...pos);group.add(m);return m;
+  };
+  function tube(group,positions,r,material){
+   const line=new T.CatmullRomCurve3(positions.map(V));
+   const m=new T.Mesh(new T.TubeGeometry(line,soft?16:32,r,soft?8:12,false),material);group.add(m);return m;
+  }
+  const center=V([.09,-1.25,.14]), axis=V([.028,.93,-.34]).normalize(), origin=center.clone().addScaledVector(axis,-.15);
+  const direction=new T.Quaternion().setFromUnitVectors(V([0,0,1]),axis);
+  // The external landmarks are a schematic, separate from the segmented atlas.
+  const ext=groups.vulva;ext.position.copy(center).addScaledVector(axis,-.055);ext.quaternion.copy(direction);ext.rotateZ(Math.PI); // Keep the anterior landmarks at the top in the perineal view.
+  const outer=mat("#bd747c"),inner=mat("#d892a1"),vestibule=mat("#926276"),opening=mat("#482c45");
+  ball(ext,[0,0,.01],[.295,.36,.064],vestibule);
+  for(const s of [-1,1]){
+   tube(ext,[[s*.05,-.285,-.017],[s*.20,-.19,-.045],[s*.226,.02,-.072],[s*.17,.21,-.035],[s*.05,.29,0]],.066,outer);
+   tube(ext,[[s*.035,-.20,-.035],[s*.105,-.11,-.06],[s*.116,.035,-.08],[s*.055,.20,-.045]],.038,inner);
+  }
+  ball(ext,[0,-.075,-.067],[.073,.116,.031],opening);
+  ball(ext,[0,.085,-.054],[.018,.017,.012],opening);
+  ball(ext,[0,.184,-.055],[.044,.038,.028],inner);
+  const spec=new T.Group(),upper=new T.Group(),lower=new T.Group();spec.add(upper,lower);scene.add(spec);
+  const metal=mat("#9bd6f4",.55,.29), grip=mat("#688dac",.36,.42), brushMat=mat("#f9d79c",.02,.64);
+  function paddle(to,up){
+   const rings=18,verts=[],indices=[];
+   for(let r=0;r<=rings;r++){
+    const t=r/rings,w=.115*(.82+.19*Math.sin(Math.PI*t))*(1-.70*Math.pow(t,10));
+    for(let k=0;k<16;k++){
+     const a=k/16*Math.PI*2,x=Math.cos(a)*w;
+     verts.push(x,up*(.05+.035*Math.sin(t*Math.PI)-.026*(x/.12)**2)+Math.sin(a)*.015,.04+t*.83);
+    }
+   }
+   for(let r=0;r<rings;r++)for(let k=0;k<16;k++){
+    const a=r*16+k,b=r*16+(k+1)%16;indices.push(a,b,a+16,b,b+16,a+16);
+   }
+   const g=new T.BufferGeometry();g.setAttribute("position",new T.Float32BufferAttribute(verts,3));g.setIndex(indices);g.computeVertexNormals();
+   to.add(new T.Mesh(g,metal));ball(to,[0,up*.05,.864],[.04,.015,.025],metal);
+  }
+  paddle(upper,1);paddle(lower,-1);
+  const handle=ball(spec,[0,-.22,-.045],[.069,.229,.053],grip);handle.rotation.x=.25;
+  ball(spec,[0,-.084,.005],[.11,.045,.06],grip);
+  const brush=new T.Group();scene.add(brush);brush.position.copy(origin);brush.quaternion.copy(direction);
+  tube(brush,[[0,0,-.32],[0,0,.24],[0,0,.54],[0,0,.95]],.014,brushMat);
+  for(let i=0;i<8;i++)ball(brush,[0,0,.96+i*.012],[.046-i*.003,.028-i*.0015,.011],brushMat);
+  const glove=mat("#68dfc4",.07,.37), inside=new T.Group(), outside=new T.Group();scene.add(inside,outside);
+  ball(inside,[0,0,-.13],[.138,.068,.20],glove);
+  for(const x of [-.052,.052]){
+   tube(inside,[[x,0,0],[x,-.005,.32],[x,.025,.66],[x,.048,.80]],.042,glove);
+   ball(inside,[x,.048,.80],[.042,.042,.042],glove);
+  }
+  const pad=ball(outside,[0,0,0],[.20,.24,.062],glove);pad.rotation.z=-.24;
+  for(let i=0;i<4;i++){
+   const x=-.127+i*.087,y=.14+(.06-Math.abs(i-1.5)*.024);
+   tube(outside,[[x,.04,0],[x+.008,y,0],[x+.014,y+.23,-.026]],.036,glove);
+   ball(outside,[x+.014,y+.23,-.026],[.036,.037,.034],glove);
+  }
+  const extIdle=V([0,-.12,1.30]);
+  let active="prepare",view="front",which=-1, context=false, selected=null, ready=false, frame=0;
+  let target=new T.Vector3(),startState=null,drag=null,dead=false,lastPose=1;
+  const points=new Map(), overlay=E("div",null,"pelvic-hotspots");overlay.setAttribute("aria-hidden","true");stage.append(overlay);
+  function choose(name){
+   if(!(name in anatomy))return;
+   selected=selected===name?null:name;
+   if(selected==="vulva")setView("external");else if(view==="external")setView("front");
+   if(selected==="bones")context=true;
+   paint();
+  }
+  function opacity(group){
+   return group==="vulva"?1:view==="external"?.09:group==="bones"?(context?.32:.12):
+      group==="bladder"?(selected===group?.81:context?.48:.16):
+      group==="vagina"&&["insert","visualize","sample","remove","digital","uterus","adnexa"].includes(active)?.28:
+      selected&&selected!==group?.35:1;
+  }
+  function refreshGroups(){
+   for(const [name,group] of Object.entries(groups)){
+    const visible=name==="vulva"?view==="external":(view!=="external"&&(name!=="bones"||context||view==="front"));
+    group.visible=visible;
+    group.traverse(m=>{
+     if(!m.isMesh||name==="vulva")return;
+     const a=opacity(name),trans=a<.99;
+     if(m.material.transparent!==trans){m.material.transparent=trans;m.material.needsUpdate=true;}
+     m.material.opacity=a;m.material.depthWrite=!trans;
+     m.material.emissive.set(selected===name?"#492334":"#000000");
+    });
+   }
+  }
+  const presets={
+   front:{p:[.14,.26,6.8],t:[.02,-.13,.11]},
+   side:{p:[4.3,-.61,.48],t:[.05,-.68,.15]},
+   canal:{p:[.15,-2.70,.73],t:[.12,-.48,-.07]},
+   external:{p:[.35,-2.82,.75],t:[.09,-1.26,.14]}
+  };
+  function draw(){
+   if(dead)return;
+   camera.lookAt(target);scene.updateMatrixWorld();camera.updateMatrixWorld();
+   renderer.render(scene,camera);
+   const rect=stage.getBoundingClientRect();
+   for(const [name,node] of points){
+    const p=V(anatomy[name].at).project(camera),hit=p.z<1&&p.z>-1&&Math.abs(p.x)<.94&&Math.abs(p.y)<.92;
+    node.hidden=!hit;
+    if(hit){node.style.left=(p.x*.5+.5)*rect.width+"px";node.style.top=(.5-p.y*.5)*rect.height+"px";}
+   }
+  }
+  function resize(){
+   if(dead)return;
+   const {width,height}=stage.getBoundingClientRect();if(width<2||height<2)return;
+   camera.aspect=width/height;camera.updateProjectionMatrix();renderer.setSize(width,height,false);draw();
+  }
+  function setView(key){
+   if(!Object.hasOwn(presets,key))return;
+   view=key;const row=presets[key];target=V(row.t);camera.position.copy(V(row.p));
+   camera.up.set(0,["canal","external"].includes(key)?0:1,["canal","external"].includes(key)?1:0);
+   paint();pose(lastPose);
+  }
+  function paint(){
+   refreshGroups();overlay.replaceChildren();points.clear();
+   if(!ready){draw();return;}
+   const activeFocus=selected?[selected]:(view==="external"?["vulva"]:startState?.focus||[]);
+   for(const n of activeFocus){
+    if(!Object.hasOwn(anatomy,n)||!groups[n].visible)continue;
+    const p=E("span",anatomy[n].name,"pelvic-marker");p.style.setProperty("--mark",anatomy[n].color);
+    points.set(n,p);overlay.append(p);
+   }
+   draw();
+  }
+  function pose(t){
+   lastPose=t;
+   const isSpec=["insert","visualize","sample","remove"].includes(active), isInside=["digital","uterus","adnexa"].includes(active);
+   spec.visible=isSpec&&view!=="external";brush.visible=active==="sample"&&view!=="external";
+   inside.visible=isInside&&view!=="external";outside.visible=["uterus","adnexa"].includes(active)&&view!=="external";
+   const entrance=active==="insert"?-(1-t)*.71:active==="remove"?-t*.78:0;
+   spec.position.copy(origin).addScaledVector(axis,entrance);
+   const roll=active==="insert"?Math.PI/2:active==="visualize"?(1-t)*Math.PI/2:0;
+   spec.quaternion.copy(direction).multiply(new T.Quaternion().setFromAxisAngle(V([0,0,1]),roll));
+   const open=active==="visualize"?t:active==="sample"?1:active==="remove"?1-t:0;
+   upper.rotation.x=-.14*open;lower.rotation.x=.14*open;
+   brush.position.copy(origin).addScaledVector(axis,-.27*(1-t));brush.rotation.setFromQuaternion(direction);
+   const stop=active==="digital"?-.23*(1-t):0;
+   inside.position.copy(origin).addScaledVector(axis,stop);
+   if(active==="uterus")inside.position.add(V([0,-.015,-.093]));
+   if(active==="adnexa")inside.position.add(V([which*.09,0,-.045]));
+   inside.quaternion.copy(direction).multiply(new T.Quaternion().setFromAxisAngle(V([0,1,0]),active==="adnexa"?which*.18:0));
+   outside.position.copy(extIdle);
+   if(active==="adnexa")outside.position.x=which*.83;
+   outside.position.z+=.08*(1-t); draw();
+  }
+  function replay(force=false){
+   if(frame)cancelAnimationFrame(frame);
+   frame=0;
+   const motion=force||!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+   if(!motion||!["insert","visualize","sample","remove","digital","uterus","adnexa"].includes(active)){pose(1);return;}
+   let first;const duration=active==="visualize"?880:850;
+   function tick(now){
+    if(dead||!stage.isConnected)return;
+    if(first===undefined)first=now;
+    const t=Math.min(1,(now-first)/duration);
+    pose(t*t*(3-2*t));frame=t<1?requestAnimationFrame(tick):0;
+   }
+   pose(0);frame=requestAnimationFrame(tick);
+  }
+  function rotate(a,b){
+   const s=new T.Spherical().setFromVector3(camera.position.clone().sub(target));
+   s.theta+=a;s.phi=Math.max(.08,Math.min(Math.PI-.08,s.phi+b));
+   camera.up.set(0,1,0);camera.position.setFromSpherical(s).add(target);draw();
+  }
+  function zoom(k){
+   const delta=camera.position.clone().sub(target);delta.setLength(Math.min(12,Math.max(.76,delta.length()*k)));camera.position.copy(target).add(delta);draw();
+  }
+  canvas.addEventListener("pointerdown",e=>{if(e.button!==0)return;drag=[e.pointerId,e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});
+  canvas.addEventListener("pointermove",e=>{
+   if(drag?.[0]!==e.pointerId)return;rotate((drag[1]-e.clientX)*.007,(drag[2]-e.clientY)*.007);drag=[e.pointerId,e.clientX,e.clientY];
+  });
+  for(const event of ["pointerup","lostpointercapture","pointercancel"])canvas.addEventListener(event,()=>{drag=null});
+  stage.addEventListener("keydown",e=>{
+   const key=e.key;if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","+","=","-"].includes(key))return;
+   e.preventDefault(); if(key==="+"||key==="="||key==="-")zoom(key==="-"?1.14:.88);
+   else rotate(key==="ArrowLeft"?.20:key==="ArrowRight"?-.20:0,key==="ArrowUp"?.17:key==="ArrowDown"?-.17:0);
+  });
+  const ro=new ResizeObserver(resize);ro.observe(stage);
+  const mo=new MutationObserver(()=>{if(!stage.isConnected)dispose()});mo.observe(document.querySelector("#view")||document.body,{childList:true,subtree:true});
+  function dispose(){
+   if(dead)return;dead=true;ro.disconnect();mo.disconnect();if(frame)cancelAnimationFrame(frame);
+   const materials=new Set();
+   scene.traverse(m=>{m.geometry?.dispose();if(m.material)materials.add(m.material)});
+   materials.forEach(m=>m.dispose());renderer.dispose();
+  }
+  function decode(value,TArray){return new TArray(Uint8Array.from(atob(value),x=>x.charCodeAt(0)).buffer);}
+  function load(payload){
+   if(dead||!stage.isConnected)return;
+   for(const data of payload.meshes){
+    const g=new T.BufferGeometry(),pos=Float32Array.from(decode(soft?data.lowPositions:data.positions,Int16Array),x=>x/payload.scale);
+    g.setAttribute("position",new T.BufferAttribute(pos,3));g.setIndex(new T.BufferAttribute(decode(soft?data.lowTriangles:data.triangles,Uint16Array),1));g.computeVertexNormals();
+    const m=new T.Mesh(g,mat(anatomy[data.group].color,data.group==="bones"?0:.02,data.group==="bones"?.82:.53));
+    if(data.name==="external-os")m.material.color.set("#93435c");
+    groups[data.group].add(m);
+   }
+   ready=true;paint();resize();
+  }
+  function setStep(row){startState=row;active=row.id;selected=null;setView(row.view);replay();}
+  setView("front");resize();
+  return {load,setStep,setView,zoom,replay,choose,side:s=>{which=s;pose(1)},context:x=>{context=x;paint()},dispose};
+ }
+ function render(root,data,pdf){
+  const title=E("div",null,"pelvic-topline"),detail=E("p","For simulated OSCE practice. The anatomy comes from a reference atlas; exam movements and external anatomy are illustrative.","ob-notice");
+  title.append(E("span","INTERACTIVE EXAM WALKTHROUGH","eyebrow"),pdf(5,"OSCE PDF pp. 5–7"));
+  const steps=E("nav",null,"pelvic-steps");steps.setAttribute("aria-label","Examination steps");
+  const layout=E("div",null,"pelvic-layout"), left=E("section",null,"pelvic-visual"),right=E("section",null,"pelvic-copy");
+  const bar=E("div",null,"pelvic-model-bar"),views=E("div",null,"pelvic-views"),tools=E("div",null,"pelvic-tools");
+  const stage=E("div",null,"pelvic-stage");stage.tabIndex=0;stage.setAttribute("role","region");stage.setAttribute("aria-label","3D pelvic model. Drag or use arrow keys to rotate. Plus and minus zoom.");
+  const load=E("p","Loading 3D anatomy…","pelvic-status");load.setAttribute("role","status");stage.append(load);
+  const badge=E("span","REFERENCE ANATOMY","pelvic-stage-badge"),cue=E("p",null,"pelvic-model-cue"),legend=E("div",null,"pelvic-anatomy");
+  const osView=E("figure",null,"pelvic-os-view");osView.hidden=true;
+  osView.innerHTML='<svg viewBox="0 0 100 86" width="78" height="67" role="img" aria-label="Schematic cervix and external os between blue speculum blades"><ellipse cx="50" cy="43" rx="41" ry="29" fill="#57344d" stroke="#8c5879" stroke-width="2"/><path d="M15 33q35-26 70 0l-6 5Q50 20 21 38zm0 20q35 26 70 0l-6-5Q50 66 21 48z" fill="#86b8d6"/><ellipse cx="50" cy="43" rx="20" ry="15" fill="#e7a0b3"/><ellipse cx="50" cy="43" rx="7" ry="3" fill="#8f4964"/><path d="M58 41l17-7" stroke="#f8dbe7" stroke-width="1.3" fill="none"/></svg><figcaption>External os<br><small>Schematic view</small></figcaption>';
+  stage.append(badge,osView);
+  const sideBar=E("div",null,"pelvic-sides"),sideR=B("Patient’s right",()=>side(-1)),sideL=B("Patient’s left",()=>side(1));sideBar.append(sideR,sideL);sideBar.hidden=true;
+  const ctx=B("Show landmarks",()=>{context=!context;ctx.textContent=context?"Hide landmarks":"Show landmarks";ctx.setAttribute("aria-pressed",String(context));view?.context(context);});
+  ctx.setAttribute("aria-pressed","false");
+  const replay=B("Replay movement",()=>view?.replay(true));
+  const zoomIn=B("+",()=>view?.zoom(.84)),zoomOut=B("−",()=>view?.zoom(1.19));
+  zoomIn.setAttribute("aria-label","Zoom in");zoomOut.setAttribute("aria-label","Zoom out");
+  tools.append(zoomOut,zoomIn,ctx,replay);bar.append(views,tools);
+  const modelLabel=E("small","Drag to rotate. Use the view presets to reorient.","pelvic-hint");
+  left.append(bar,stage,modelLabel,cue,sideBar,legend);
+  layout.append(left,right);root.append(title,detail,steps,layout);
+  const refs=E("details",null,"ob-disclosure pelvic-credits");
+  refs.append(E("summary","About the 3D model and sources"));
+  const credit=E("p");credit.append("Anatomy: Kristen Browne, Heidi Schlehlein et al., HuBMAP Human Reference Atlas, Visible Human Female (NLM). ",H("https://humanatlas.io/3d-reference-library","Atlas")," · ",H("https://3d.nih.gov/entries/3DPX-020984","NIH bony pelvis")," · ",H("https://github.com/organui/uterus-3d/blob/404a6039b2d667e2b4e08ae71d4964cd9b963cf1/public/models/ATTRIBUTION.md","OrganUI organ adaptation")," · ",H("https://creativecommons.org/licenses/by/4.0/","CC BY 4.0"),". The meshes were aligned, recolored and prepared for web use. External landmarks, instruments and palpation markers are schematics, not scans.");
+  refs.append(credit,E("p","Spoken lines adapt the supplied OSCE PDF into patient-facing practice wording. They are not quoted scripts or a clinical protocol."));
+  const cases=E("details",null,"ob-disclosure pelvic-cases");cases.append(E("summary","How the pelvic examination appeared in past batches"));
+  for(const item of data.cases){
+   const card=E("article",null,"pelvic-case");card.append(E("small",item.batch,"eyebrow"),E("strong",item.title),E("p",item.note),pdf(item.page,"PDF p. "+item.page));cases.append(card);
+  }
+  root.append(cases,refs);
+  let context=false,view=null,i=0,activeView="front",activeSide=-1,selected=null;
+  const preset=key=>{activeView=key;badge.textContent=key==="external"?"SCHEMATIC EXTERNAL VIEW":"REFERENCE ANATOMY";for(const [id,b] of Object.entries(viewBtns))b.setAttribute("aria-pressed",String(id===key));view?.setView(key);};
+  const viewBtns=Object.fromEntries(Object.entries(labels).map(([k,v])=>[k,B(v,()=>preset(k))]));
+  views.append(...Object.values(viewBtns));
+  for(const [key,value] of Object.entries(anatomy)){
+   const pill=B(value.name,()=>{
+    selected=selected===key?null:key;
+    for(const p of legend.children)p.setAttribute("aria-pressed",String(p.dataset.target===selected));
+    if(key==="vulva"&&selected)preset("external");else if(activeView==="external"&&selected)preset("front");
+    if(key==="bones"&&selected&&!context){context=true;ctx.textContent="Hide landmarks";ctx.setAttribute("aria-pressed","true");}
+    view?.choose(key);
+   },"pelvic-anatomy-chip");pill.dataset.target=key;pill.style.setProperty("--mark",value.color);
+   pill.setAttribute("aria-pressed","false");legend.append(pill);
+  }
+  const stepBtns=data.steps.map((s,n)=>B(String(n+1).padStart(2,"0")+" "+s.title,()=>select(n),"pelvic-step"));
+  steps.append(...stepBtns);
+  function side(v){activeSide=v;sideR.setAttribute("aria-pressed",String(v===-1));sideL.setAttribute("aria-pressed",String(v===1));view?.side(v);}
+  function select(n,focus=false){
+   i=n;const s=data.steps[i];selected=null;
+   stepBtns.forEach((b,k)=>{if(k===i)b.setAttribute("aria-current","step");else b.removeAttribute("aria-current");});
+   for(const b of legend.children)b.setAttribute("aria-pressed","false");
+   const head=E("header",null,"pelvic-speech-top"),h=E("h2",s.title);h.tabIndex=-1;
+   head.append(E("span","STEP "+(i+1)+" / "+data.steps.length+" · "+s.phase.toUpperCase(),"eyebrow"),h,pdf(s.pages[0],s.pages.length===1?"PDF p. "+s.pages[0]:"PDF pp. "+s.pages.join("–")));
+   const talk=E("section",null,"pelvic-say");talk.append(E("h3","Say to the patient"));
+   for(const spoken of s.script)talk.append(E("p","“"+spoken+"”"));
+   const doList=E("section",null,"pelvic-check");doList.append(E("h3","Do & check"),addList(s.checks));
+   const actions=E("div",null,"pelvic-nav"),prev=B("← Previous",()=>select(i-1,true)),next=B(i===data.steps.length-1?"Start again":"Next step →",()=>select((i+1)%data.steps.length,true),"button");
+   prev.disabled=i===0;actions.append(prev,next);right.replaceChildren(head,talk,doList,actions);
+   cue.textContent=s.cue;badge.textContent=s.view==="external"?"SCHEMATIC EXTERNAL VIEW":"REFERENCE ANATOMY";
+   osView.hidden=!["visualize","sample"].includes(s.id);
+   replay.disabled=!["insert","visualize","sample","remove","digital","uterus","adnexa"].includes(s.id);
+   sideBar.hidden=s.id!=="adnexa";if(!sideBar.hidden)side(activeSide);
+   preset(s.view);view?.setStep(s);
+   if(focus)h.focus();
+  }
+  select(0);
+  requestAnimationFrame(async()=>{
+   if(!root.isConnected)return;
+   try{
+    const [data]=await Promise.all([meshData(),loadThree()]);if(!root.isConnected)return;
+    view=makeViewer(stage);view.load(data);view.setStep(dataForStep());if(activeView!==dataForStep().view)view.setView(activeView);view.context(context);
+    if(dataForStep().id==="adnexa")view.side(activeSide);
+    load.remove();
+   }catch(err){
+    view?.dispose();view=null;
+    if(!root.isConnected)return;
+    load.textContent="Live 3D is unavailable in this browser. The complete spoken script and examination steps still work.";
+    stage.classList.add("pelvic-no-webgl");stage.removeAttribute("tabindex");modelLabel.textContent="Static anatomy view";
+    const image=E("img",null,"pelvic-reference-image");image.alt="Anterior teaching diagram of the atlas pelvis, uterus, cervix, ovaries, and vagina";
+    const path="/obgyn-media/pelvic-atlas-preview.webp";
+    if(window.pagesAssets?.active())window.pagesAssets.showImage(image,path,true);else image.src=path;
+    stage.prepend(image);
+    for(const b of [...Object.values(viewBtns),ctx,replay,zoomIn,zoomOut,...legend.children])b.disabled=true;
+   }
+  });
+  function dataForStep(){return data.steps[i];}
+ }
+ return {render};
+})();
+</script>
+<script>"use strict";
+window.obgynQuiz=(()=>{
+ const KEY="obgyn_osce_quiz_v1",BASE="#/alfaisal/medicine/year-4/obgyn/osce/quiz";
+ const categories={history:"History Taking",physical:"Physical Exam",oral:"Oral Stations",counseling:"Counseling"};
+ const modes={mcq:"MCQs",saq:"SAQs"};
+ const E=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+ const A=(label,url,cls="button secondary")=>{const a=E("a",label,cls);a.href=url;return a};
+ const B=(label,fn,cls="button secondary")=>{const b=E("button",label,cls);b.type="button";b.addEventListener("click",fn);return b};
+ const cap=1200;
+ const clean=s=>String(s??"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/\bcan['’]t\b/g,"can not").replace(/\b(do|does|should|is|are|was|were)n['’]t\b/g,"$1 not").replace(/\bwon['’]t\b/g,"will not").replace(/>=|≥/g," at least ").replace(/<=|≤/g," at most ").replace(/>/g," greater than ").replace(/</g," less than ").replace(/[^a-z0-9]+/g," ").trim();
+ const negative=new Set(["no","not","never","without","exclude","avoid","denies"]);
+ function wordsMatch(text,phrase){
+  if(!phrase)return false;
+  const query=" "+phrase+" ", padded=" "+text+" ", tokens=phrase.split(" ");
+  const explicitlyNegative=tokens.some(t=>negative.has(t));
+  for(let i=padded.indexOf(query);i!==-1;i=padded.indexOf(query,i+1)){
+   const preceding=padded.slice(0,i).trim().split(" ").slice(-3);
+   if(explicitlyNegative||!preceding.some(t=>negative.has(t)))return true;
+  }
+  return false;
+ }
+ function score(answer,q){
+  const text=clean(answer);
+  if(!text)return {result:"missed",matched:0,reason:"empty"};
+  if(text===clean(q.answer)||q.rubric.length===1&&q.rubric[0].some(p=>text===clean(p)))return {result:"correct",matched:q.rubric.length,reason:"match"};
+  const matched=q.rubric.filter(group=>group.some(p=>wordsMatch(text,clean(p)))).length;
+  // A response that includes a distinct wrong choice or a qualification near a
+  // key term is not assumed correct. The learner can compare it to the source.
+  const conflict=q.choices.some(c=>{const n=clean(c);return n.length>=7&&n!==clean(q.answer)&&!wordsMatch(clean(q.answer),n)&&wordsMatch(text,n);});
+  const ok=matched===q.rubric.length&&!conflict;
+  return {result:ok?"correct":"missed",matched,reason:ok?"match":conflict?"review":matched?"partial":"no-match"};
+ }
+ function stateStore(valid){
+  const native=typeof window.accounts?.snapshot==="function"&&typeof window.accounts?.save==="function";
+  function read(){
+   try{
+    const raw=native?window.accounts.snapshot()[KEY]:localStorage.getItem(KEY);
+    const values=JSON.parse(raw||"{}"), safe=Object.create(null);
+    for(const [id,row] of Object.entries(values.answers||{}))if(valid.has(id)&&["correct","missed"].includes(row?.result)&&Object.hasOwn(modes,row?.mode))safe[id]={result:row.result,mode:row.mode};
+    return safe;
+   }catch{return Object.create(null);}
+  }
+  const answers=read();
+  function save(id,result,mode){
+   if(!valid.has(id)||!["correct","missed"].includes(result)||!Object.hasOwn(modes,mode))return;
+   answers[id]={result,mode};
+   const value=JSON.stringify({answers});
+   if(native)window.accounts.save(KEY,value);
+   else try{localStorage.setItem(KEY,value)}catch{}
+  }
+  return {answers,save,native};
+ }
+ function makeMic(input){
+  const holder=E("div",null,"ob-quiz-mic");
+  const say=E("small","Type or use your browser’s dictation if it’s available.");say.setAttribute("role","status");
+  const API=window.SpeechRecognition||window.webkitSpeechRecognition;
+  let rec=null,active=false,stopping=false,base="",hadFinal=false,noticeFailed=false, closed=false,watch=null;
+  const submitText=s=>{input.value=s.slice(0,cap);};
+  function status(t){if(!closed)say.textContent=t;}
+  let button;
+  function run(){
+   if(closed)return;
+   if(active){try{stopping=true;button.disabled=true;status("Finishing transcription…");rec.stop();}catch{end();}return;}
+   try{
+    rec=new API();rec.lang=document.documentElement.lang||"en";rec.interimResults=true;rec.continuous=false;
+    base=input.value.trimEnd();hadFinal=false;noticeFailed=false;stopping=false;
+    rec.onstart=()=>{if(closed)return;status("Listening… speak your answer, then stop to review the text.");};
+    rec.onresult=e=>{
+     if(closed||!input.isConnected)return;
+     const found=[];
+     for(let i=0;i<e.results.length;i++){const row=e.results[i];found.push(row[0].transcript);hadFinal||=row.isFinal;}
+     const value=found.join(" ").trim();
+     if(value)submitText([base,value].filter(Boolean).join(" "));
+    };
+    rec.onerror=e=>{
+     if(closed)return;
+     noticeFailed=true;
+     const errors={"not-allowed":"Microphone permission wasn’t granted. You can type instead.","service-not-allowed":"Speech recognition isn’t available here. You can type instead.","audio-capture":"No microphone was available. You can type instead.","network":"The browser’s speech service couldn’t connect. You can type instead.","no-speech":"No speech was detected. Try dictating again or type your answer."};
+     status(errors[e.error]||"Dictation stopped. You can edit or type your answer.");
+     end();
+    };
+    rec.onend=()=>{end();if(!noticeFailed)status(hadFinal?"Review or edit the transcript before submitting.":"No final transcript. You can edit the text or type your answer.");};
+    active=true;button.textContent="Stop microphone";button.setAttribute("aria-pressed","true");
+    status("Starting microphone…");rec.start();
+   }catch{end();status("Couldn’t start the microphone. You can type instead.");}
+  }
+  function end(){active=false;stopping=false;if(button){button.disabled=false;button.textContent="Use microphone";button.setAttribute("aria-pressed","false");}}
+  function close(){
+   if(closed)return;
+   closed=true;watch?.disconnect();
+   if(rec){rec.onstart=rec.onresult=rec.onend=rec.onerror=null;if(active||stopping)try{rec.abort();}catch{}}
+   rec=null;active=false;
+  }
+  if(API&&window.isSecureContext!==false){
+   button=B("Use microphone",run);button.setAttribute("aria-pressed","false");
+   button.title="Dictate an answer, then review the transcript";
+   holder.append(button);
+   say.textContent="Dictation uses your browser’s speech service and may send audio to that service. Only your quiz result is saved here.";
+   if(typeof MutationObserver!=="undefined"){
+    watch=new MutationObserver(()=>{if(!input.isConnected)close();});
+    watch.observe(document.querySelector("#view")||document.body,{childList:true,subtree:true});
+   }
+  }else say.textContent="In-page dictation isn’t supported here. You can type or use your device’s keyboard dictation.";
+  holder.append(say);
+  return {holder,close,get busy(){return active||stopping;}};
+ }
+ function chapter(title,text){
+  const header=E("header",null,"ob-head ob-quiz-head");header.append(A("← Master OSCE Portal","#/alfaisal/medicine/year-4/obgyn/osce","ob-back"),E("div","YEAR 4 · OBGYN","eyebrow"),E("h1",title),E("p",text));return header;
+ }
+ function group(items){
+  const list=E("ul");items.forEach(s=>list.append(E("li",s)));return list;
+ }
+ function scramble(values){
+  const out=[...values];
+  for(let i=out.length-1;i>0;i--){const n=Math.floor(Math.random()*(i+1));[out[i],out[n]]=[out[n],out[i]];}
+  return out;
+ }
+ function render(root,data,route,pdf){
+  let voice, view="menu";
+  const stationById=new Map(data.map(s=>[s.id,s]));
+  const questions=data.flatMap(s=>s.questions), byId=new Map(questions.map(q=>[q.id,q]));
+  const store=stateStore(byId);
+  const mode=Object.hasOwn(modes,route)?route:null;
+  const wrong=()=>questions.filter(q=>store.answers[q.id]?.result==="missed");
+  function quizLink(label,url,cls){
+   const link=A(label,url,cls);
+   link.addEventListener("click",e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||window.location?.hash!==url)return;
+    e.preventDefault();
+    if(url===BASE+"/missed")missed();else if(mode&&url===BASE+"/"+mode)index();else if(url===BASE)menu();
+   });
+   return link;
+  }
+  const badge=()=>quizLink("Missed Questions ("+wrong().length+")",BASE+"/missed","button secondary ob-quiz-missed");
+  function clear(){voice?.close();voice=null;root.replaceChildren();}
+  function subnav(backLabel,backTo,extras=[]){
+   const d=E("nav",null,"ob-quiz-nav");d.setAttribute("aria-label","Quiz navigation");d.append(quizLink(backLabel,backTo),...extras);return d;
+  }
+  function menu(){
+   view="menu";clear();
+   root.append(chapter("Master OSCE Quiz","Choose how you want to answer. Both modes use the same prompts and draw on the same OSCE PDF."));
+   const actions=E("div",null,"ob-quiz-nav"),row=E("div",null,"ob-quiz-mode-grid");
+   actions.append(badge(),E("span",questions.length+" prompts · "+data.length+" stations","ob-count"));
+   const choice=(m,h,d)=>{const a=A("",BASE+"/"+m,"ob-station-card ob-quiz-mode");a.append(E("span",m.toUpperCase(),"eyebrow"),E("strong",h),E("small",d));return a;};
+   row.append(choice("mcq","Multiple-choice questions","Pick one of four answers and get immediate feedback."),choice("saq","Short-answer questions","Type or dictate your answer, then compare it with the source."));
+   const note=E("p",store.native?"Missed questions are shared across both modes and saved to your account.":"In this private draft, missed questions are shared across both modes and saved in this browser.","ob-notice");
+   root.append(actions,row,note);
+  }
+  function index(){
+   view="index";clear();
+   root.append(chapter("Master OSCE Quiz · "+modes[mode],"Choose a station to answer five questions. The format changes, not the questions."));
+   root.append(subnav("← Quiz modes",BASE,[A("Switch to "+modes[mode==="mcq"?"saq":"mcq"],BASE+"/"+(mode==="mcq"?"saq":"mcq")),badge()]));
+   const filters=E("div",null,"ob-quiz-filters"),label=E("label","Search stations"),search=E("input"),kindLabel=E("label","Station type"),type=E("select"),items=E("div",null,"ob-quiz-topic-groups");search.type="search";search.placeholder="e.g. PPROM";
+   function option(k,t){const o=E("option",t);o.value=k;type.append(o);}
+   option("","All station types");for(const [k,t] of Object.entries(categories))option(k,t);
+   label.append(search);kindLabel.append(type);filters.append(label,kindLabel);root.append(filters,items);
+   function paint(){
+    items.replaceChildren();let available=0;
+    for(const [k,t] of Object.entries(categories)){
+     const list=data.filter(s=>s.category===k&&(!type.value||type.value===k)&&clean(s.title).includes(clean(search.value)));
+     if(!list.length)continue;available+=list.length;
+     const section=E("section",null,"ob-quiz-topic-group"),cards=E("div",null,"ob-station-grid");
+     section.append(E("h2",t));
+     for(const s of list){
+      const correct=s.questions.filter(q=>store.answers[q.id]?.result==="correct").length;
+      const missed=s.questions.filter(q=>store.answers[q.id]?.result==="missed").length;
+      const b=B("",()=>run(s.questions,mode,{station:s}),"ob-station-card ob-quiz-topic");
+      b.append(E("span",s.questions.length+" questions","eyebrow"),E("strong",s.title),E("small",correct+" correct"+(missed?" · "+missed+" missed":"")));
+      cards.append(b);
+     }
+     section.append(cards);items.append(section);
+    }
+    if(!available)items.append(E("p","No stations matched your search.","ob-notice"));
+   }
+   search.addEventListener("input",paint);type.addEventListener("change",paint);paint();
+  }
+  function missed(){
+   view="missed";clear();
+   const list=wrong();
+   root.append(chapter("Missed Questions","Try a missed prompt again in either format. A correct retry clears it from this list."));
+   const links=subnav("← Quiz modes",BASE);
+   if(list.length)links.append(B("Retry all as MCQs",()=>run(list,"mcq",{missed:true}),"button"),B("Retry all as SAQs",()=>run(list,"saq",{missed:true})));
+   root.append(links);
+   if(!list.length){root.append(E("p","Nothing to retry yet. Missed prompts will appear here after you answer them.","ob-notice"));return;}
+   const items=E("div",null,"ob-quiz-missed-list");
+   for(const q of list){
+    const s=stationById.get(q.station),box=E("article",null,"ob-box ob-quiz-retry");
+    box.append(E("span",s.title,"eyebrow"),E("h2",q.q));
+    const buttons=E("div",null,"ob-quiz-nav");
+    buttons.append(B("Retry as MCQ",()=>run([q],"mcq",{missed:true})),B("Retry as SAQ",()=>run([q],"saq",{missed:true})));box.append(buttons);items.append(box);
+   }
+   root.append(items);
+  }
+  function run(set,format,context){
+   if(!set.length)return;
+   view="run";let i=0,picked=null,feedback=null,variants=[];
+   const results=new Map(),pane=E("section",null,"ob-box ob-quiz-runner");
+   function load(n,focus=true){
+    i=n;picked=null;feedback=null;const q=set[i];variants=scramble([q.answer,...q.choices]);paint(focus);
+   }
+   function answer(q,found){
+    store.save(q.id,found.result,format);results.set(q.id,found.result);
+    feedback=found;paint(true);
+   }
+   function complete(){
+    view="summary";clear();
+    const correct=[...results.values()].filter(r=>r==="correct").length;
+    root.append(chapter(context.station?.title||"Missed Questions","Practice complete."));
+    root.append(subnav(context.missed?"← Missed Questions":"← "+format.toUpperCase()+" stations",context.missed?BASE+"/missed":BASE+"/"+format,[badge()]));
+    const box=E("section",null,"ob-box ob-quiz-summary");box.append(E("h2",correct+" of "+set.length+" correct"),E("p",correct===set.length?"No questions from this set need a retry.":"Questions that still need work are ready in Missed Questions."));
+    const links=E("div",null,"ob-quiz-nav");links.append(B("Try this set again",()=>run(set,format,context)),quizLink("Open Missed Questions",BASE+"/missed","button"));box.append(links);root.append(box);
+   }
+   function paint(focus=false){
+    voice?.close();voice=null;
+    if(view!=="run")return;
+    const q=set[i],s=stationById.get(q.station);
+    clear();root.append(subnav(context.missed?"← Missed Questions":"← "+format.toUpperCase()+" stations",context.missed?BASE+"/missed":BASE+"/"+format,[badge()]));
+    pane.replaceChildren();
+    const topline=E("div",null,"ob-quiz-run-meta"), heading=E("h1",q.q), title=E("span","QUESTION "+(i+1)+" / "+set.length+" · "+modes[format],"eyebrow");
+    heading.tabIndex=-1;topline.append(title,E("span",categories[s.category]+" · "+s.title,"ob-quiz-subject"));pane.append(topline,heading);root.append(pane);
+    const form=E("form",null,"ob-quiz-form"), actions=E("div",null,"ob-quiz-nav");
+    if(format==="mcq"){
+     const options=E("div",null,"ob-quiz-options");
+     for(const [n,value] of variants.entries()){
+      const correct=value===q.answer;
+      let cls="ob-quiz-option";
+      if(feedback&&(correct||value===picked))cls+=correct?" is-correct":" is-incorrect";
+      const b=B("",()=>{picked=value;answer(q,{result:correct?"correct":"missed",reason:"mcq"});},cls);
+      b.append(E("b",String.fromCharCode(65+n)),E("span",value));
+      if(feedback){b.disabled=true;if(correct)b.append(E("small","Correct answer"));else if(value===picked)b.append(E("small","Your choice"));}
+      options.append(b);
+     }
+     pane.append(options);
+     if(!feedback)pane.append(B("I don’t know",()=>answer(q,{result:"missed",reason:"skip"})));
+    }else if(!feedback){
+     const label=E("label","Your short answer","ob-quiz-answer-label"),input=E("textarea");input.rows=4;input.maxLength=cap;input.required=true;input.placeholder="Type your answer in your own words…";
+     label.append(input);form.append(label);voice=makeMic(input);form.append(voice.holder);
+     const submit=E("button","Check answer","button");submit.type="submit";
+     actions.append(submit,B("Show answer / I don’t know",()=>answer(q,{result:"missed",reason:"skip"})));form.append(actions);pane.append(form);
+     form.addEventListener("submit",e=>{
+      e.preventDefault();const value=input.value.trim();if(!value){input.focus();return;}
+      if(voice?.busy){input.focus();return;}
+      answer(q,{...score(value,q),value});
+     });
+    }
+    if(feedback){
+     const good=feedback.result==="correct",box=E("section",null,"ob-quiz-feedback "+(good?"is-correct":"is-incorrect"));
+     box.setAttribute("aria-labelledby","ob-quiz-feedback-title");
+     const resultTitle=E("h2",format==="mcq"?(good?"Correct":"Added to Missed Questions"):feedback.reason==="manual"?(good?"Marked correct":"Marked for retry"):good?"Key points matched":"Review your answer");
+     resultTitle.id="ob-quiz-feedback-title";resultTitle.tabIndex=-1;box.append(resultTitle,E("b","Model answer"),E("p",q.answer),pdf(q.page,"OSCE PDF p. "+q.page));
+     if(format==="saq"){
+      if(feedback.value)box.append(E("b","Your answer"),E("p",feedback.value,"ob-quiz-entered"));
+      if(feedback.reason!=="skip"&&feedback.reason!=="manual")box.append(E("small",good?"The checker matched the expected phrases. Check the source if context matters.":"The checker could not confirm every key point. Compare your wording with the PDF before marking."));
+      const own=E("div",null,"ob-quiz-nav");
+      own.append(B(good?"Mark for retry":"My wording is correct",()=>answer(q,{...feedback,result:good?"missed":"correct",reason:"manual"})));
+      box.append(own);
+     }
+     pane.append(box);
+     const next=B(i===set.length-1?"Finish set":"Next question →",()=>i===set.length-1?complete():load(i+1),"button");pane.append(next);
+     if(focus)resultTitle.focus();
+    }else if(focus)heading.focus();
+   }
+   load(0);
+  }
+  if(route==="missed")missed();else if(mode)index();else menu();
+ }
+ return {render,score};
+})();
+</script>
+<script>"use strict";
+window.obgynStudy=(()=>{
+ const base="#/alfaisal/medicine/year-4/obgyn";
+ const files={osce:"/obgyn-osce-source.pdf",saq:"/obgyn-saq-source.pdf",ctg:"/obgyn-ctg-source.pdf"};
+ const visualSets={
+  ctg:{title:"CTG",description:"Read original fetal monitoring strips and work through interpretation cases."},
+  instrument:{title:"Surgical Instruments",description:"Identify instruments from the original photos, then check their names and uses."}
+ };
+ const labels={history:"History Taking",physical:"Physical Exam",oral:"Oral Stations",counseling:"Counseling"};
+ const descriptions={
+  history:"Practise focused histories aloud, compare case versions, and answer examiner questions.",
+  physical:"Work through pelvic examination on a rotatable anatomy model, with the spoken script beside each step.",
+  oral:"Say your answer out loud, then open the discussion points to check it.",
+  counseling:"Patient-facing discussions from the PDF, grouped under History Taking."
+ };
+ const kinds={P:"Physical exam",T:"CTG interpretation",H:"History",C:"Counseling",O:"Oral"};
+ let dataRequest=null,quizRequest=null;
+ const arr=a=>Array.isArray(a)?a:[];
+ const E=(tag,text,cl)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cl)n.className=cl;return n};
+ const A=(text,href,cl)=>{const n=E("a",text,cl);n.href=href;return n};
+ const button=(txt,click,cl="button secondary")=>{const n=E("button",txt,cl);n.type="button";n.addEventListener("click",click);return n};
+ const pagesOf=pages=>arr(pages).filter(n=>Number.isSafeInteger(n)&&n>0);
+ const pageLabel=pages=>{const p=pagesOf(pages);return p.length?(p[0]===p.at(-1)?"PDF p. "+p[0]:"PDF pp. "+p[0]+"–"+p.at(-1)):"Open source PDF"};
+ function pdf(kind,page,text){
+  const hasPage=Number.isSafeInteger(page)&&page>0, second=kind==="instrument"&&hasPage&&page>6;
+  const file=kind==="instrument"?"/obgyn-instrument-"+(second?"7-12":"1-6")+"-source.pdf":files[kind];
+  const href=file+(hasPage?"#page="+(second?page-6:page):"");
+  const a=A(text||"Open source PDF",href,"ob-source");
+  a.target="_blank";a.rel="noopener noreferrer";
+  window.pagesAssets?.bindLink(a,href);
+  return a
+ }
+ function head(title,detail,kind,pages){
+  const h=E("header",null,"ob-head");
+  h.append(E("div","ALFAISAL MEDICINE · YEAR 4 · OBGYN","eyebrow"),E("h1",title),E("p",detail));
+  if(kind)h.append(pdf(kind,pagesOf(pages)[0],pages?.length?pageLabel(pages):"Open original PDF"));
+  return h
+ }
+ function box(title,kind,pages){
+  const s=E("section",null,"ob-box"),h=E("div",null,"ob-box-heading");
+  h.append(E("h2",title));
+  if(kind)h.append(pdf(kind,pagesOf(pages)[0],pageLabel(pages)));
+  s.append(h);return s
+ }
+ function disclosure(label){
+  const d=E("details",null,"ob-disclosure");d.append(E("summary",label));return d
+ }
+ function notice(s){return E("p",s,"ob-notice")}
+ function list(lines,ordered=false){
+  const ul=E(ordered?"ol":"ul");
+  for(const t of arr(lines))if(typeof t==="string"&&t.trim())ul.append(E("li",t));
+  return ul
+ }
+ function historyCheck(groups){
+  const out=E("div",null,"ob-checklist");
+  for(const g of arr(groups)){
+   const set=E("fieldset");set.append(E("legend",g.label));
+   for(const line of arr(g.lines)){
+    const lab=E("label",null,"ob-checkline"),cb=E("input");cb.type="checkbox";
+    lab.append(cb,E("span",line));set.append(lab)
+   }
+   out.append(set)
+  }
+  return out
+ }
+ function practiceClock(){
+  const row=E("div",null,"ob-clock"),out=E("output","0:00");out.setAttribute("aria-label","Elapsed practice time");out.setAttribute("aria-live","off");
+  let started=0,elapsed=0,interval=0;
+  const update=()=>{const n=Math.floor((elapsed+(started?Date.now()-started:0))/1000);out.textContent=Math.floor(n/60)+":"+String(n%60).padStart(2,"0")};
+  const stop=()=>{if(started)elapsed+=Date.now()-started;started=0;clearInterval(interval);interval=0;update();toggle.textContent="Resume timer"};
+  const toggle=button("Start timer",()=>{if(started){stop();return}started=Date.now();toggle.textContent="Pause timer";interval=setInterval(()=>{if(!row.isConnected)stop();else update()},250)});
+  const reset=button("Reset",()=>{stop();elapsed=0;update();toggle.textContent="Start timer"});
+  row.append(out,toggle,reset);return row
+ }
+ function batches(data){
+  const s=box("Past Batch Stations","osce",[2]);
+  s.append(E("p","Reported stations by batch and group (11th–15th). Labels and uncertainties follow the PDF index."));
+  const d=disclosure("Browse the batch-by-station table"), label=E("label","Batch group"),filter=E("select");
+  filter.setAttribute("aria-label","Filter past batch stations");
+  const add=(value,text)=>{const o=E("option",text);o.value=value;filter.append(o)};
+  add("","All batch groups");for(const row of arr(data.batches))add(row[0],row[0]);
+  label.append(filter);d.append(label);
+  const wrap=E("div",null,"ob-table-scroll");wrap.tabIndex=0;wrap.setAttribute("role","region");wrap.setAttribute("aria-label","Past batch stations table");
+  const table=E("table"),thead=E("thead"),hr=E("tr"),tbody=E("tbody");
+  for(const h of ["Batch group",..."1234567".split("").map(n=>"Station "+n)]){
+   const th=E("th",h);th.scope="col";hr.append(th)
+  }
+  thead.append(hr);table.append(thead,tbody);wrap.append(table);d.append(wrap);
+  const current=()=>{
+   tbody.replaceChildren();
+   for(const [batch,...stations] of arr(data.batches)){
+    if(filter.value&&filter.value!==batch)continue;
+    const tr=E("tr"),th=E("th",batch);th.scope="row";tr.append(th);
+    if(!stations.length){const td=E("td","OSCE not found in the source.","ob-table-missing");td.colSpan=7;tr.append(td)}
+    else for(const entry of stations){
+     const [code,...rest]=entry.split(":"),td=E("td",null,"ob-table-"+code);
+     td.append(E("small",kinds[code]),E("span",rest.join(":").trim()));tr.append(td)
+    }
+    tbody.append(tr)
+   }
+  };
+  filter.addEventListener("change",current);current();
+  const eighth=E("p","The PDF also lists an eighth oral station for 14A: ","ob-caption");
+  eighth.append(A("bacterial vaginosis / vulvovaginitis",base+"/osce/oral/oral-bv","ob-source"));d.append(eighth);
+  s.append(d);
+  const original=disclosure("View the original index image");
+  const img=E("img");img.alt="11th to 15th batch OSCE station index, as transcribed in the table above";img.width=809;img.height=675;img.loading="lazy";
+  window.pagesAssets?.active()?window.pagesAssets.showImage(img,"/obgyn-media/past-batch-index.webp"):img.src="/obgyn-media/past-batch-index.webp";
+  original.append(img);s.append(original);
+  return s
+ }
+ const norm=v=>String(v??"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g," ").trim();
+ function tiles(set,url){
+  const out=E("div",null,"ob-station-grid");
+  for(const item of set){
+   const a=A("",url(item),"ob-station-card");
+   a.append(E("span",item.topic||"Station","eyebrow"),E("strong",item.title),E("small",arr(item.batches).join(" · ")||pageLabel(item.pages)));
+   out.append(a)
+  }
+  return out
+ }
+ function index(root,title,stations,url,initial=""){
+  const area=box(title),search=E("input");search.type="search";search.value=initial;search.placeholder="Find a topic, station or batch";search.setAttribute("aria-label","Find a topic, station or batch");
+  const controls=E("div",null,"ob-search"),select=E("select");select.setAttribute("aria-label","Filter by topic");
+  const add=(value,text)=>{const o=E("option",text);o.value=value;select.append(o)};
+  add("","All topics");
+  for(const topic of [...new Set(stations.map(s=>s.topic).filter(Boolean))].sort((a,b)=>a.localeCompare(b)))add(topic,topic);
+  controls.append(search,select);
+  const results=E("div"),count=E("p",null,"ob-caption");count.setAttribute("aria-live","polite");
+  const update=()=>{
+   const terms=norm(search.value).split(" ").filter(Boolean);
+   const filtered=stations.filter(s=>(!select.value||s.topic===select.value)&&terms.every(t=>norm([s.title,s.topic,...arr(s.batches),...arr(s.aliases)].join(" ")).includes(t)));
+   count.textContent=filtered.length+" "+(filtered.length===1?"station":"stations");
+   results.replaceChildren(filtered.length?tiles(filtered,url):E("p","No matching topics in this section."));
+  };
+  search.addEventListener("input",update);select.addEventListener("change",update);
+  area.append(controls,count,results);update();root.append(area)
+ }
+ function stationFigures(item,kind){
+  const figures=arr(item.figures);
+  if(!figures.length)return null;
+  const s=box(kind==="ctg"?"Read the original traces":"Inspect the original photographs",kind,item.pages);
+  for(const f of figures){
+   if(!/^(ctg|instrument)-[a-z0-9-]+\.webp$/.test(f.file))continue;
+   const url="/obgyn-media/"+f.file,figure=E("figure",null,"ob-saq-figure"),img=E("img");
+   img.alt=f.alt||"Original illustration from the study PDF";img.decoding="async";img.loading="lazy";
+   const links=E("div",null,"ob-figure-links"),full=A("Open full-size image",url,"ob-source");
+   full.target="_blank";full.rel="noopener noreferrer";
+   window.pagesAssets?.bindLink(full,url);
+   links.append(full,pdf(kind,f.page,"PDF p. "+f.page));
+   figure.append(img,E("figcaption",f.caption||"Original source image"),links);
+   const load=()=>{
+    if(img.dataset.requested)return;
+    img.dataset.requested="yes";
+    window.pagesAssets?.active()?window.pagesAssets.showImage(img,url):img.src=url;
+   };
+   if(f.reveal===true){
+    const d=disclosure("Show the annotated original · PDF p. "+f.page);
+    d.addEventListener("toggle",()=>{if(d.open)load()});d.append(figure);s.append(d);
+   }else{s.append(figure);load()}
+  }
+  return s
+ }
+ function station(root,item,kind,lane,back,sourceKind=kind){
+  const title=head(item.title,item.topic||labels[lane]||"Short-answer practice",sourceKind,item.pages);
+  title.prepend(A("← Back to "+(kind==="saq"?visualSets[lane]?.title||"SAQs":labels[lane]),back,"ob-back"));
+  if(arr(item.batches).length)title.append(E("p",arr(item.batches).join(" · "),"ob-caption"));
+  if(kind==="osce")title.append(practiceClock());
+  if(kind==="saq"&&sourceKind==="saq"&&["saq-instruments","saq-forceps","saq-vacuum","saq-iucd"].includes(item.id)){
+   title.append(A("Practise with the instrument photos →",homeLane("saq","instrument"),"ob-back"));
+  }
+  root.append(title,notice("Past exam study notes. Not a clinical protocol."));
+  const variants=arr(item.variants);
+  if(variants.length){
+   const s=box(kind==="saq"?(sourceKind===kind?"Case or prompt by batch":"Station prompt"):"Case presentation & past batch wording",sourceKind,item.pages);
+   for(const [i,v] of variants.entries()){
+    const d=disclosure(v.label||"Case variant "+(i+1));d.open=i===0;
+    d.append(E("p",v.text,null));
+    if(pagesOf(v.pages).length)d.append(pdf(sourceKind,v.pages[0],pageLabel(v.pages)));
+    s.append(d)
+   }
+   root.append(s)
+  }
+  if(arr(item.script).length){
+   const s=box("What to say to the patient",sourceKind,item.pages);
+   s.append(E("p","Practice out loud and check off each step as you cover it."),historyCheck(item.script));root.append(s)
+  }
+  const visuals=stationFigures(item,sourceKind);if(visuals)root.append(visuals);
+  const visualPages=[...new Set(pagesOf(item.figurePages))];
+  if(visualPages.length){
+   const s=box("Images and figures from this case",kind,item.pages);
+   s.append(E("p","These are original source pages and may also show explanations.","ob-caption"));
+   for(const p of visualPages){
+    const d=disclosure("View the source page · p. "+p),img=E("img");
+    img.alt="Source PDF page "+p+" with the original case figure; open the PDF for full detail.";
+    img.loading="lazy";img.decoding="async";
+    d.addEventListener("toggle",()=>{if(!d.open||img.dataset.requested)return;img.dataset.requested="yes";
+     const path="/obgyn-media/"+kind+"-"+p+".webp";
+     window.pagesAssets?.active()?window.pagesAssets.showImage(img,path,true):img.src=path
+    });
+    d.append(img,pdf(kind,p,"Open this PDF page"));s.append(d)
+   }
+   root.append(s)
+  }
+  if(arr(item.qa).length){
+   const label=kind==="saq"?"Practice questions & source answers":"Examiner questions & source answers",s=box(label,sourceKind,item.pages);
+   s.append(E("p","Try your answer first, then select the question to reveal the answer."));
+   for(const q of item.qa){const d=disclosure(q.q);d.append(arr(q.a).length?list(q.a):E("p","No answer is documented in this source."));s.append(d)}
+   root.append(s)
+  }
+  for(const notes of arr(item.sections)){
+   const s=box(notes.title,sourceKind,notes.pages||item.pages);s.append(list(notes.lines));root.append(s)
+  }
+  if(!variants.length&&!arr(item.script).length&&!arr(item.qa).length&&!arr(item.sections).length)root.append(notice("The PDF doesn’t include a full station or answer for this topic."));
+ }
+ const homeLane=(s,lane)=>base+"/"+s+(lane?"/"+encodeURIComponent(lane):"");
+ const stationUrl=(section,lane)=>(item)=>homeLane(section,lane)+"/"+encodeURIComponent(item.id);
+ function osce(root,data,lane,id){
+  const history=arr(data.history),oral=arr(data.oral),counsel=arr(data.counseling);
+  if(!Object.hasOwn(labels,lane)){
+   root.append(head("Master OSCE Portal","Explore the past batch index, then choose how you want to practise.","osce"),batches(data));
+   const choices=box("Practice by station type"),grid=E("div",null,"ob-station-grid");
+   for(const x of ["history","physical","oral"]){
+    const a=A("",homeLane("osce",x),"ob-station-card");
+    const count=x==="physical"?"1 interactive 3D station":x==="history"?history.length+counsel.length+" histories & counseling stations":oral.length+" oral & interpretation stations";
+    a.append(E("span",count,"eyebrow"),E("strong",labels[x]),E("small",descriptions[x]));grid.append(a)
+   }
+   choices.append(grid);root.append(choices);
+   const quiz=box("Master OSCE Quiz");
+   quiz.append(E("p","Practise station questions as MCQs or short answers, then retry your missed questions."),A("Open Master OSCE Quiz →",homeLane("osce","quiz"),"button"));
+   root.append(quiz);return
+  }
+  const set=lane==="oral"?oral:lane==="counseling"?counsel:lane==="history"?history:[];
+  const selected=set.find(x=>x.id===id);
+  if(selected){station(root,selected,"osce",lane,homeLane("osce",lane));return}
+  const hero=head(lane==="physical"?"Pelvic examination":labels[lane],descriptions[lane],lane==="physical"?null:"osce");
+  if(lane==="physical")hero.classList.add("pelvic-hero");
+  hero.prepend(A("← Back to Master OSCE Portal",homeLane("osce"),"ob-back"));root.append(hero);
+  if(lane==="physical"){
+   if(id&&id!=="pelvic-examination")root.append(notice("That station isn’t in this section."));
+   const section=E("div",null,"pelvic-station");
+   section.setAttribute("aria-label","Pelvic examination station");
+   root.append(section);
+   if(window.obgynPelvis&&data.pelvic)window.obgynPelvis.render(section,data.pelvic,(page,text)=>pdf("osce",page,text));
+   else section.append(notice("The pelvic examination station is unavailable."),pdf("osce",5,"Open the examination PDF"));
+   return
+  }
+  if(id)root.append(notice("That station isn’t in this section. Choose a topic below."));
+  if(lane==="history"){
+   const s=box("General obstetric and gynecologic history","osce",[13,17]);
+   s.append(E("p","Review the general history framework, or practise the counseling stations separately."),A("Open Counseling ("+counsel.length+")",homeLane("osce","counseling"),"button secondary"));root.append(s)
+  }
+  index(root,lane==="oral"?"Oral & interpretation index":labels[lane]+" index",set,stationUrl("osce",lane));
+ }
+ function saq(root,data,lane,id){
+  const config=Object.hasOwn(visualSets,lane)?visualSets[lane]:null;
+  if(config){
+   const visual=arr(data.saq.visual?.[lane]),selected=visual.find(x=>x.id===id);
+   if(selected){station(root,selected,"saq",lane,homeLane("saq",lane),lane);return}
+   const heading=head(config.title,config.description);
+   heading.prepend(A("← Back to SAQs",homeLane("saq"),"ob-back"));root.append(heading);
+   const source=box("Source PDF");
+   if(lane==="ctg")source.append(pdf("ctg",null,"Open CTG Made Easy · 56 pages"));
+   else source.append(pdf("instrument",1,"Open Surgical Instruments · original pp. 1–6"),pdf("instrument",7,"Open Surgical Instruments · original pp. 7–12"));
+   root.append(source);
+   if(id)root.append(notice("That station isn’t in this section. Choose a station below."));
+   index(root,lane==="ctg"?"CTG interpretation stations":"Instrument identification stations",visual,stationUrl("saq",lane));return
+  }
+  const set=arr(data.saq.stations);
+  const selected=lane==="topic"?set.find(x=>x.id===id):null;
+  if(selected){station(root,selected,"saq",lane,homeLane("saq"));return}
+  const heading=head("Short-answer questions","Study by topic, compare past batch prompts and check your answers.","saq");
+  const shortcuts=E("nav",null,"ob-visual-shortcuts");shortcuts.setAttribute("aria-label","Image-based SAQ sections");
+  for(const [key,info] of Object.entries(visualSets))shortcuts.append(A(info.title,homeLane("saq",key),"button secondary"));
+  heading.append(shortcuts);root.append(heading);
+  const s=box("Most Repeated SAQ Topics","saq",[1]);
+  s.append(E("p","Counts come from the batch/group list on page 1 of the compilation. These are reported appearances, not predictions."));
+  const repeats=E("ol",null,"ob-repeats");
+  for(const row of [...arr(data.saq.repeats)].sort((a,b)=>arr(b.batches).length-arr(a.batches).length)){
+   const li=E("li"),summary=E("div"),match=row.id&&set.find(x=>x.id===row.id);
+   const link=match?stationUrl("saq","topic")(match):homeLane("saq","repeats")+"/"+encodeURIComponent(row.title);
+   summary.append(A(row.title,link),E("small",arr(row.batches).join(" · ")));
+   li.append(summary,E("span",arr(row.batches).length+"×","ob-count"));repeats.append(li);
+  }
+  s.append(repeats);root.append(s);
+  const visual=box("Image-based SAQ stations"),grid=E("div",null,"ob-station-grid");
+  for(const [key,info] of Object.entries(visualSets)){
+   const a=A("",homeLane("saq",key),"ob-station-card");
+   a.append(E("span",arr(data.saq.visual?.[key]).length+" stations","eyebrow"),E("strong",info.title),E("small",info.description));grid.append(a)
+  }
+  visual.append(grid);root.append(visual);
+  index(root,"SAQ topic bank",set,stationUrl("saq","topic"),lane==="repeats"?id:"");
+ }
+ function render(target,{section,station:lane="",topic:id=""}={}){
+  const root=E("div",null,"ob-wrap");target.replaceChildren(root);
+  if(section==="mcq"){
+   root.append(head("Master MCQ Portal","The MCQ section is set aside for a later update."));return
+  }
+  if(section==="resources"){
+   root.append(head("Compiled PDFs & resources","Open the original OBGYN OSCE and SAQ compilations."));const s=box("OBGYN source PDFs");
+   s.append(pdf("osce",1,"OBGYN OSCE file · 111 pages"),pdf("saq",1,"Compiled OBGYN SAQs · 53 pages"),pdf("ctg",1,"CTG Made Easy · 56 pages"),pdf("instrument",1,"Surgical Instruments · original pp. 1–6"),pdf("instrument",7,"Surgical Instruments · original pp. 7–12"));root.append(s);return
+  }
+  if(section==="osce"&&lane==="quiz"){
+   const waiting=E("p","Loading Master OSCE Quiz…");waiting.setAttribute("role","status");root.append(waiting);
+   if(!quizRequest){
+    const q=fetch("/obgyn-osce-quiz.json",{credentials:"same-origin",cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json();}).catch(e=>{if(quizRequest===q)quizRequest=null;throw e;});
+    quizRequest=q;
+   }
+   const request=quizRequest;
+   request.then(data=>{
+    if(root.isConnected&&quizRequest===request)window.obgynQuiz.render(root,data,id,(page,text)=>pdf("osce",page,text));
+   }).catch(()=>{
+    if(root.isConnected)root.replaceChildren(notice("Couldn’t load the Master OSCE Quiz."),button("Retry",()=>render(target,{section,station:lane,topic:id})));
+   });
+   return;
+  }
+  const pending=E("p","Loading OBGYN study materials…");pending.setAttribute("role","status");root.append(pending);
+  if(!dataRequest){
+   const next=fetch("/obgyn-study.json",{credentials:"same-origin",cache:"no-store"}).then(r=>{
+    if(!r.ok)throw Error();return r.json()
+   }).catch(e=>{if(dataRequest===next)dataRequest=null;throw e});
+   dataRequest=next;
+  }
+  const request=dataRequest;
+  request.then(data=>{
+   if(!root.isConnected||dataRequest!==request)return;
+   root.replaceChildren();
+   if(section==="saq")saq(root,data,lane,id);else osce(root,data,lane,id);
+  }).catch(()=>{
+   if(!root.isConnected)return;
+   root.replaceChildren(notice("Couldn’t load OBGYN study materials. Check your sign-in and try again."),button("Retry",()=>render(target,{section,station:lane,topic:id})));
+  });
+ }
+ return {render,clear:()=>{dataRequest=null;quizRequest=null}};
+})();
+</script>
+<script>"use strict";
 const $=s=>document.querySelector(s);
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n}
 const pathURL=parts=>"#/"+parts.map(encodeURIComponent).join("/");
@@ -2835,6 +4012,10 @@ function draw(){
  toolbar.append(back,name,nav);
  const pane=el("section","study-content");
  pane.setAttribute("aria-label",selected.title);
+ if(current.id==="obgyn"){
+   pane.tabIndex=0;
+   view.append(pane);window.obgynStudy.render(pane,{section:selected.id,station,topic});return;
+ }
  if(current.id==="pediatrics"&&selected.mode==="ped-mcq"){
    view.append(pane);window.ambMcq.render(pane,{ids,block:"pediatrics"});return
  }
@@ -2892,6 +4073,7 @@ function updateLibraryAccess(){
   window.studyAnki?.clearManifest?.();
   window.ambMcq?.clear?.();
   window.ambNotes?.clear?.();
+  window.obgynStudy?.clear?.();
   for(const selector of ['#imd-anki-dialog','#imd-lecture-dialog','#imd-confirm','#pdf-dialog','#student-menu','#student-panel']){
    const dialog=$(selector);if(dialog?.open)dialog.close();
   }
@@ -2911,7 +4093,8 @@ addEventListener("study-account-change",updateLibraryAccess);
 addEventListener("hashchange",()=>{
  if(!libraryAccount)return;
  draw();
- $("#main").focus({preventScroll:true});
+ const obgynPane=$('body[data-study-block="obgyn"] .study-content');
+ (obgynPane||$("#main")).focus({preventScroll:true});
  window.scrollTo({top:0});
 });
 const finishLibraryCheck=()=>{accessReady=true;updateLibraryAccess()};
