@@ -658,7 +658,7 @@ body[data-cosmetic-cursor="pixel-pointer"],.reward-preview[data-preview="pixel-p
 </main>
 <dialog id="student-menu" aria-labelledby="student-menu-title"><div class="dialog-top"><h2 id="student-menu-title">Student tools</h2><form method="dialog"><button class="button secondary">Close</button></form></div><div id="student-menu-dock"></div></dialog>
 <dialog id="student-panel" aria-labelledby="student-panel-title"></dialog>
-<dialog id="account-dialog" aria-labelledby="account-title"></dialog><dialog id="pdf-dialog" aria-labelledby="pdf-title"><h2 id="pdf-title">IMD MCQ Collection</h2><p>Verify the original question, figure or answer key in the 285-page replacement compilation.</p><div class="actions"><a id="pdf-open" class="button" target="_blank" rel="noopener">Open source page</a><form method="dialog"><button class="button secondary">Close</button></form></div></dialog>
+<dialog id="account-dialog" aria-labelledby="account-title"></dialog><dialog id="pdf-dialog" aria-labelledby="pdf-title"><h2 id="pdf-title">IMD MCQ Collection · 10th–15th batches</h2><p>Current question bank source · PDF page <strong id="pdf-page">1</strong> of 285.</p><div class="actions"><a id="pdf-open" class="button" target="_blank" rel="noopener">Open source page</a><form method="dialog"><button class="button secondary">Close</button></form></div></dialog>
 <dialog id="imd-confirm" aria-labelledby="imd-confirm-title" aria-describedby="imd-confirm-detail">
  <h2 id="imd-confirm-title"></h2><p id="imd-confirm-detail"></p>
  <form method="dialog" class="actions"><button type="submit" value="cancel" class="button secondary" autofocus>Cancel</button><button type="submit" id="imd-confirm-accept" value="confirm" class="button">Continue</button></form>
@@ -884,7 +884,7 @@ window.examCatalog=[{
  {id:"osce",name:"OSCE",title:"OSCE practice",detail:"Practice clinical stations, checklists and 3D examinations.",mode:"osce"},
  {id:"mcq",name:"MCQs",title:"MCQ practice & batch exams",detail:"Practice by topic, review missed questions or sit an individual batch exam for this block.",mode:"mcq"},
  {id:"saq",name:"SAQs",title:"Short-answer questions",detail:"No SAQ sets have been added for IMD yet."}
- ],resources:[{name:"IMD MCQ Collection",pages:285,mode:"pdf"}]
+ ],resources:[{name:"IMD MCQ Collection (285 pages)",url:"/imd-mcq-collection.pdf"},{name:"Archived IMD MCQ compilation (279 pages)",url:"/imd-legacy-mcq-archive.pdf",archive:true}]
  },{
  id:"amb",name:"AMB",detail:"OSCE revision notes by specialty and a separate MCQ section",icon:"✚",sections:[
  {id:"osce",name:"OSCE",title:"Master OSCE Portal",detail:"Review stations from the source index, organized by specialty.",mode:"amb-notes"},
@@ -2616,7 +2616,9 @@ function confirmImdAction(viewer,kind,unanswered){
 function openPdf(page){
  if(!libraryAccount)return;
  const n=Math.min(285,Math.max(1,Math.floor(Number(page)||1)));
- const a=$("#pdf-open"),path="/imd-compiled.pdf#page="+n;
+ const a=$("#pdf-open"),path="/imd-mcq-collection.pdf#page="+n;
+ $("#pdf-page").textContent=n;
+ a.textContent="Open PDF at page "+n;
  if(window.pagesAssets?.active())window.pagesAssets.bindLink(a,path);else a.href=path;
  if(!$("#pdf-dialog").open)$("#pdf-dialog").showModal();
 }
@@ -2801,12 +2803,14 @@ function draw(){
  }
  const content=el("div","study-empty");
  content.append(el("h1","",selected.title),el("p","",selected.detail));
- if(selected.mode==="pdf"){
-   const actions=el("div","actions"),pdf=link("button","Open replacement compilation (285 pages)","/imd-compiled.pdf");
-   pdf.target="_blank";pdf.rel="noopener";actions.append(pdf);content.append(actions);
- }
- if(selected.id==="resources")for(const resource of current.resources.filter(r=>r.url)){
-   const l=link("button secondary",resource.name,resource.url);l.target="_blank";l.rel="noopener";content.append(l);
+ if(selected.id==="resources"){
+   const actions=el("div","actions");
+   for(const resource of current.resources.filter(r=>r.url)){
+    const l=link(resource.archive?"button secondary":"button",resource.name,resource.url);
+    l.target="_blank";l.rel="noopener";actions.append(l);
+   }
+   content.append(actions);
+   if(current.resources.some(r=>r.archive))content.append(el("p","","The archived compilation is for reference only. MCQ feedback links to the current collection."));
  }
  pane.append(content);view.append(pane);
 }
