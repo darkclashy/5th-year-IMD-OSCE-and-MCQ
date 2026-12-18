@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>Transfer IMD progress</title>
+  <style>
+    :root{color-scheme:light dark;--canvas:#ecf2ee;--card:#fff;--ink:#17342f;--muted:#42615a;--edge:#c9ddd1;--teal:#22594e;--hint:#edf7f0;--strong:#fff}
+    @media(prefers-color-scheme:dark){:root{--canvas:#111e1b;--card:#1c2b26;--ink:#e3efe8;--muted:#b5ccc1;--edge:#415c52;--teal:#8fdabe;--hint:#243730;--strong:#152820}}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--canvas);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{width:min(100% - 2rem,44rem);margin:clamp(1rem,8vh,6rem) auto;padding:clamp(1.15rem,4vw,2.5rem);border:1px solid var(--edge);border-radius:1.5rem;background:var(--card)}
+    a{color:var(--teal);font-weight:650;text-underline-offset:.22em}
+    :focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+    h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.07;letter-spacing:-.04em;margin:.22em 0 .38em}
+    p{margin:.6em 0}
+    .eyebrow{margin-top:1.55rem;font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;font-weight:750;color:var(--muted)}
+    .muted{color:var(--muted)}
+    .status{background:var(--hint);border:1px solid var(--edge);border-radius:.85rem;padding:.8rem 1rem;margin:1.3rem 0 .9rem}
+    button{background:var(--teal);color:var(--strong);border:0;border-radius:.7rem;padding:.72rem 1.1rem;font:750 1rem/1.3 system-ui;cursor:pointer}
+    button:disabled{border:1px solid var(--edge);background:var(--hint);color:var(--muted);cursor:not-allowed}
+    .rules{margin:1.5rem 0 0;padding:1.2rem 0 0;border-top:1px solid var(--edge)}
+    ol{padding-left:1.55em;margin:.55em 0}
+    li+li{margin-top:.3em}
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./">Back to the original IMD portal</a>
+    <p class="eyebrow">Alfaisal University · 5th Year IMD</p>
+    <h1>Transfer IMD progress</h1>
+    <p>Download your saved question progress from the original IMD site without changing or deleting it.</p>
+    <div id="status" class="status" role="status" aria-live="polite">Looking for saved IMD progress in this browser…</div>
+    <button id="download" type="button" disabled>Download transfer file</button>
+    <noscript><p>Turn on JavaScript in the browser you used to study to download your progress.</p></noscript>
+    <section class="rules" aria-labelledby="next">
+      <strong id="next">How to bring it over</strong>
+      <ol>
+        <li>Open this page on the same device, browser, and browser profile you used for IMD. Private windows and cleared browser data may have no saved progress.</li>
+        <li>Download the transfer file and keep it private. Nothing is sent from this page.</li>
+        <li>When you have access to the new Exam Library, sign in to your student account and go to <strong>Settings → View progress → Import old IMD progress</strong>.</li>
+      </ol>
+    </section>
+  </main>
+  <script>
+    (() => {
+      "use strict";
+      const keys = Object.freeze([
+        ["practice", "imd_5th_year_mcq_rebuilt_state_v2"],
+        ["batches", "imd_individual_batch_attempts_v1"],
+        ["legacyPractice", "imd_5th_year_mcq_full_state_v1"]
+      ]);
+      const status = document.getElementById("status");
+      const download = document.getElementById("download");
+      const isObject = value => value !== null && typeof value === "object" && !Array.isArray(value);
+      const objectSize = value => isObject(value) ? Object.keys(value).length : 0;
+      const hasPractice = state => objectSize(state.answers) + objectSize(state.revealed) +
+        objectSize(state.reviewAttempts) + (Array.isArray(state.missed) ? state.missed.length : 0) > 0;
+      const hasBatches = state => Object.values(state).some(attempt => isObject(attempt) &&
+        (objectSize(attempt.answers) > 0 || attempt.finished === true || Number.isInteger(attempt.index)));
+      function readExport() {
+        const progress = {};
+        let blocked = false, invalid = false;
+        for (const [field, key] of keys) {
+          let raw;
+          try { raw = window.localStorage.getItem(key); }
+          catch { blocked = true; break; }
+          if (raw === null) continue;
+          try {
+            const value = JSON.parse(raw);
+            if (!isObject(value)) { invalid = true; continue; }
+            if (field === "batches" ? hasBatches(value) : field === "practice" ? isObject(value.answers) || hasPractice(value) : hasPractice(value)) progress[field] = value;
+          } catch { invalid = true; }
+        }
+        // v2 answers are authoritative even if the student intentionally reset them.
+        if (isObject(progress.practice?.answers)) delete progress.legacyPractice;
+        const hasProgress = hasPractice(progress.practice || {}) || hasPractice(progress.legacyPractice || {}) || hasBatches(progress.batches || {});
+        return {progress, blocked, invalid, hasProgress};
+      }
+      function refresh() {
+        const found = readExport();
+        download.disabled = !found.hasProgress;
+        status.textContent = found.hasProgress
+          ? found.invalid || found.blocked
+            ? "Some saved IMD data was unreadable. You can still download the progress that was found."
+            : "Saved IMD progress found. Your transfer file is ready to download."
+          : found.blocked
+            ? "This browser blocked access to saved progress. Try opening the original IMD site in your usual browser profile."
+            : found.invalid
+              ? "Saved IMD data was found, but this browser could not read it. Your original data has not been changed."
+              : "No saved IMD question progress was found in this browser. Try the device and browser profile you originally studied in.";
+        return found;
+      }
+      download.addEventListener("click", () => {
+        const found = refresh();
+        if (!found.hasProgress) return;
+        const file = new Blob(
+          [JSON.stringify({format:"exam-library-imd-progress",version:1,progress:found.progress}) + "\n"],
+          {type:"application/json"}
+        );
+        const href = URL.createObjectURL(file);
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.download = "imd-progress-transfer.json";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+        setTimeout(() => URL.revokeObjectURL(href), 15000);
+        status.textContent = "Download started. Your original IMD progress was not changed.";
+      });
+      window.addEventListener("storage", event => {
+        if (event.key === null || keys.some(([, key]) => key === event.key)) refresh();
+      });
+      window.addEventListener("pageshow", refresh);
+      refresh();
+    })();
+  </script>
+</body>
+</html>
